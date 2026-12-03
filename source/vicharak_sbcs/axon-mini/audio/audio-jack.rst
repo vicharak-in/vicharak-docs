@@ -38,7 +38,7 @@ Headset mic (jack)
 
 .. code-block:: bash
 
-   arecord -D hw:0,0 -f cd -d 5 /tmp/test.wav
+   arecord -D hw:AxonMini,1 -f S16_LE -r 48000 -c 2 -d 5 /tmp/test.wav
    aplay -D plughw:0,0 /tmp/test.wav
 
 Volume
