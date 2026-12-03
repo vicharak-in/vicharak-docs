@@ -7,7 +7,7 @@ UART
 
 .. warning::
 
-    We recommend to use Linux Kernel 7.1.0-rc4-mini+ and the latest Debian 13
+    We recommend to use Linux Kernel 7.1.0-rc4-axon-mini and the latest Debian 13
     (Trixie) image from :ref:`axon-mini-downloads`, in order to support below
     overlays. Flash the image using this
     :doc:`QDL Flash Tool Guide <../axon-mini-linux/linux-usage-guide/qdl-tool-guide>`
@@ -15,7 +15,7 @@ UART
     .. code::
 
         sudo apt update
-        sudo apt reinstall linux-image-7.1.0-rc4-mini+ linux-headers-7.1.0-rc4-mini+
+        sudo apt reinstall linux-image-7.1.0-rc4-axon-mini linux-headers-7.1.0-rc4-axon-mini
 
 Introduction
 ------------

@@ -25,7 +25,7 @@ Prerequisites
 .. code-block::
 
    sudo apt update
-   sudo apt reinstall linux-image-7.1.0-rc4-mini+ linux-headers-7.1.0-rc4-mini+
+   sudo apt reinstall linux-image-7.1.0-rc4-axon-mini linux-headers-7.1.0-rc4-axon-mini
 
 Configure display timings and panel driver
 ```````````````````````````````````````````
