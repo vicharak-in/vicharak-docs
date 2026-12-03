@@ -64,8 +64,8 @@ Flash Image to eMMC
 
 .. code-block:: console
 
-   tar -xvf V1.0_vicharak_axon-mini_7.1_02122024-debian-emmc.tar.gz
-   cd V1.0_vicharak_axon-mini_7.1_02122024-debian-emmc
+   tar -xvf V1.0.0_vicharak_axon-mini_7.1.0_01122026-Debian13-emmc.tar.xz
+   cd V1.0.0_vicharak_axon-mini_7.1.0_01122026-Debian13-emmc
 
 3. Put Axon Mini into **EDL mode** (see :ref:`axon-mini-linux-enter-edl-mode`).
 
@@ -79,7 +79,7 @@ Example:
 
 .. code-block:: console
 
-   vicharak@axon-mini:~/Downloads/V1.0_vicharak_axon-mini_7.1_02122024-debian-emmc$ sudo ~/QDL_2.7.1_Linux_x64/qdl -s emmc --allow-fusing prog_firehose_ddr.elf rawprogram*.xml patch*.xml
+   vicharak@axon-mini:~/Downloads/V1.0.0_vicharak_axon-mini_7.1.0_01122026-Debian13-emmc$ sudo ~/QDL_2.7.1_Linux_x64/qdl -s emmc --allow-fusing prog_firehose_ddr.elf rawprogram*.xml patch*.xml
 
 Expected output (abbreviated):
 

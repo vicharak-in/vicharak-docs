@@ -67,8 +67,8 @@ Flash Image to eMMC
 
 .. code-block:: console
 
-   tar -xvf V1.0_vicharak_axon-mini_7.1_02122024-debian-emmc.tar.gz
-   cd V1.0_vicharak_axon-mini_7.1_02122024-debian-emmc
+   tar -xvf V1.0.0_vicharak_axon-mini_7.1.0_01122026-Debian13-emmc.tar.xz
+   cd V1.0.0_vicharak_axon-mini_7.1.0_01122026-Debian13-emmc
 
 3. Put Axon Mini into **EDL mode** (see :ref:`axon-mini-windows-enter-edl-mode`).
 

@@ -24,15 +24,14 @@ Example package names:
 
 .. code-block:: console
 
-   V1.0_vicharak_axon-mini_7.1_02122024-debian-emmc.tar.gz
-   V1.0_vicharak_axon-mini_7.1_02122024-debian-ufs.tar.gz
+   V1.0.0_vicharak_axon-mini_7.1.0_01122026-Debian13-emmc.tar.xz
 
 Uncompressing the Image
 =======================
 
 .. code-block:: console
 
-   tar -xvf <download_image.tar.gz>
+   tar -xvf <download_image.tar.xz>
    cd <extracted_image_directory>
 
 The extracted directory should contain files similar to:
