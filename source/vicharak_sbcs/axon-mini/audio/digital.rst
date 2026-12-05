@@ -54,10 +54,15 @@ Example:
 
    vicharak@axon-mini:~$ arecord -l
    **** List of CAPTURE Hardware Devices ****
-   ...
+   card 0: AxonMini [Axon-Mini], device 1: MultiMedia2 Capture (*) []
+     Subdevices: 1/1
+     Subdevice #0: subdevice #0
+   card 0: AxonMini [Axon-Mini], device 2: MultiMedia3 Capture (*) []
+     Subdevices: 1/1
+     Subdevice #0: subdevice #0
 
-* Identify the capture card/device associated with the digital mic (DMIC) path.
-* Note the card and device numbers for the commands below.
+* Use **device 2** (``MultiMedia3 Capture``) for the digital mic (DMIC) path.
+* Note the card name (``AxonMini``) for the commands below.
 
 3. Record Audio from Digital Microphone
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
@@ -81,9 +86,7 @@ Step 1: Record Audio
 
 .. code-block:: bash
 
-   arecord -D plughw:0,0 -f S16_LE -r 16000 -c 2 dmic_test.wav
-
-Replace ``plughw:0,0`` with the DMIC capture device from ``arecord -l``.
+   arecord -D hw:AxonMini,2 -f S16_LE -r 48000 -c 2 -d 3 /tmp/dmic.wav
 
 Parameter Explanation
 ,,,,,,,,,,,,,,,,,,,,,
@@ -94,52 +97,25 @@ Parameter Explanation
 
    * - Parameter
      - Meaning
-   * - ``-D plughw:0,0``
-     - Select DMIC capture device
+   * - ``-D hw:AxonMini,2``
+     - Select DMIC capture device (``MultiMedia3 Capture``)
    * - ``-f S16_LE``
      - 16-bit signed little-endian format
-   * - ``-r 16000``
-     - Sampling rate (16 kHz)
+   * - ``-r 48000``
+     - Sampling rate (48 kHz)
    * - ``-c 2``
-     - Stereo recording (use ``-c 1`` for mono if required)
-   * - ``dmic_test.wav``
+     - Stereo recording
+   * - ``-d 3``
+     - Record for 3 seconds
+   * - ``/tmp/dmic.wav``
      - Output file
 
-Step 2: Stop Recording
-""""""""""""""""""""""
-
-Press:
-
-.. code-block:: text
-
-   Ctrl + C
-
-Step 3: Playback Recorded Audio
+Step 2: Playback Recorded Audio
 """""""""""""""""""""""""""""""
 
 .. code-block:: bash
 
-   aplay dmic_test.wav
-
-Recommended Settings for Speech Applications
-"""""""""""""""""""""""""""""""""""""""""""""
-
-.. code-block:: bash
-
-   arecord -D plughw:0,0 -f S16_LE -r 16000 -c 1 speech_dmic.wav
-
-This configuration is ideal for:
-
-* Speech recognition
-* Voice assistants
-* Embedded AI applications
-
-Notes
-,,,,,
-
-* Use ``plughw`` instead of ``hw`` to allow automatic format conversion
-* 16 kHz is sufficient for most voice applications
-* Higher sample rates (e.g., 44100 Hz / 48000 Hz) may be used for higher quality
+   aplay -D plughw:0,0 /tmp/dmic.wav
 
 Troubleshooting
 ---------------
