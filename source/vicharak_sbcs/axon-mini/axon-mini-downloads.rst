@@ -69,6 +69,24 @@ Axon Mini Pin-outs Guide
 ------------------------
 `Download Pinouts </_static/files/axon_mini_V0.2_Pinout_Guide.pdf>`_
 
+Step File
+---------
+
+**Axon Mini Board 3D File**
+
+`Download File </_static/files/Axon-Mini_3D_file_V0.2.step.7z>`_
+
+.. note::
+
+    The step file is compressed using 7zip. You can use `7zip <https://www.7-zip.org/>`_ or
+    `WinRAR <https://www.win-rar.com/>`_ to extract the file.
+
+    For **Linux**, you can use the following command to extract the file:
+
+    .. code-block:: console
+
+        7z x <file_name>.7z
+
 Mechanical Information
 ----------------------
 .. list-table::
