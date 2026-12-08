@@ -17,6 +17,18 @@ Camera
 .. image:: /_static/images/qcs6490-axon-mini/axon-mini-mipi-csi0.webp
    :width: 80%
 
+.. important::
+
+   **MIPI CSI 3** and **MIPI CSI 4** share the same camera control **I2C** bus.
+
+   Camera sensors are addressed on I2C by a fixed 7-bit slave ID. If you connect
+   the **same** sensor model on CSI 3 and CSI 4 at the same time (identical I2C
+   address), both devices collide on the shared bus and cannot be used together.
+
+   Use **different** sensors (different I2C addresses) on CSI 3 and CSI 4 if you
+   need both ports active simultaneously. Other CSI ports that do not share this
+   bus are not affected by this limitation.
+
 Hardware Required
 ------------------
 
@@ -58,8 +70,15 @@ How to Attach Camera to Axon Mini
    - **30-pin B2B** path (one of the four CSI links), or
    - **22-pin FPC** path
 
-3. Note which CSI port you used — the overlay (if used) must match that port
+3. Note which CSI port you used. The overlay (if used) must match that port
    and sensor.
+
+   .. note::
+
+      Do not place two identical sensors (same I2C ID) on **CSI 3** and
+      **CSI 4** together. Those ports share one I2C bus. Different sensors
+      with unique I2C addresses are fine on CSI 3 + CSI 4 at the same time.
+
 4. Power on the board.
 
 Enable Overlays In Axon Mini
@@ -216,4 +235,7 @@ Troubleshooting
 - ``qcam: command not found`` — complete the libcamera build/install steps above.
 - No camera / open fails — confirm cable, CSI port, and overlay for **OV5647**
   or **IMX415**.
+- Two cameras on **CSI 3** and **CSI 4** fail or only one works. Those ports
+  share an I2C bus; identical sensors (same I2C address) conflict. Use different
+  sensors, or use only one of CSI 3 / CSI 4 for that sensor model.
 - Permission errors on ``/dev/dma_heap/*`` — re-run ``sudo chmod 666 /dev/dma_heap/*``.
