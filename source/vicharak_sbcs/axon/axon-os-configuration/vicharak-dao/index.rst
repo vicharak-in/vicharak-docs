@@ -2,9 +2,6 @@
 Vicharak-DAO : Remote Access for Vicharak Computers
 ######################################################
 
-.. warning::
-
-   **Beta Version** : 1.1.0
 
 Through `Vicharak-Dao <https://dao.vicharak.in/>`_, users can connect and enable secure, hassle-free **remote access** to their Vicharak devices from **anywhere in the world**.  
 It lets you access the command-line interface of your device directly from your web browser, making remote management quick and reliable.  

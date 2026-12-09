@@ -8,10 +8,10 @@ Axon OS Configuration
    OS Details <basic>
    Set Hotspot <wifi-hotspot>
    Docker Setup <docker-setup>
-   Update Package <update-package>
    Screen Sharing <screen-sharing>
    Change Splash Screen/Logo <splash-screen>
    Tailscale Support <tailscale-support>
+   ROS2 (Robot Operating System) <ros2>
    Vicharak Config <vicharak-config/index>
    Vicharak Dao ( Remote Access For Vicharak Boards ) <vicharak-dao/index>
    OBS Setup <obs-setup>

@@ -42,6 +42,7 @@ Create the json file
 .. code-block:: json
     
     {
+        "DRAM_STATUS": "NO",
         "uart": [
             {
                 "id": 0,
@@ -59,7 +60,7 @@ Create the json file
                 "RX": "GPIOL_72"
             }
         ],
-        "i2c": [
+        "i2cmaster": [
             {
                 "id": 3,
                 "SCL": "GPIOT_RXP27",
@@ -78,20 +79,23 @@ Create the json file
         "onewire": [],
         "can": [],
         "i2s": [],
-        "i2cslave": []
+        "i2cslave": [],
+        "jtag": [],
+        "dht": []
     }
 
 .. note::
 
-    1. Increase the ``id`` parameter by 1 sequentially. Gaps in the ``id`` sequence are not allowed.
+    1. Increase the ``id`` parameter by 1 sequentially. Gaps in the ``id`` sequence are not allowed, and id should start from 0. For example, if you have 3 UARTs and 2 I2Cs, the UARTs should have ids 0, 1, and 2, and the I2Cs should have ids 3 and 4.
     2. Duplicate pins are not allowed, for example, each pin (e.g., ``GPIOT_RXP28``) can only be assigned once.
-    3. Ensure the ``JSON`` file has the following sequence of peripheral's:
+    3. Ensure the ``JSON`` file has the following sequence of peripheral's and Set ``DRAM_STATUS`` to ``NO`` to skip DRAM configuration or ``YES`` to include it.
 
     .. code-block:: json
         
             {
+                "DRAM_STATUS": "NO",
                 "uart": [],
-                "i2c": [],
+                "i2cmaster": [],
                 "gpio": [],
                 "pwm": [],
                 "ws": [],
@@ -99,7 +103,9 @@ Create the json file
                 "onewire": [],
                 "can": [],
                 "i2s": [],
-                "i2cslave": []
+                "i2cslave": [],
+                "jtag": [],
+                "dht": []
             }
 
     4. Do not skip any peripherals. If a peripheral is not required, leave the brackets empty for that peripheral.   

@@ -1,4 +1,5 @@
 {
+    "DRAM_STATUS": "NO",
     "uart": [
         {
             "id": 0,
@@ -6,7 +7,7 @@
             "RX": "GPIOT_RXN28"
         }
     ],
-    "i2c": [
+    "i2cmaster": [
         {
             "id": 1,
             "SCL": "GPIOL_73",
@@ -37,6 +38,7 @@
         {
             "id": 4,
             "SLAVE": 2,
+            "MODE": 1,
             "CLK-OUT": "GPIOR_173",
             "MISO-IN": "GPIOR_174",
             "MOSI-OUT": "GPIOT_RXN27",
@@ -47,5 +49,7 @@
     "onewire": [],
     "can": [],
     "i2s": [],
-    "i2cslave": []
+    "i2cslave": [],
+    "jtag": [],
+    "dht": []
 }

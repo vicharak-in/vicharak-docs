@@ -1,4 +1,5 @@
 {
+    "DRAM_STATUS": "NO",
     "uart": [
         {
             "id": 0,
@@ -131,7 +132,7 @@
             "RX": "GPIOT_RXN09"
         }
     ],
-    "i2c": [
+    "i2cmaster": [
         {
             "id": 26,
             "SCL": "GPIOT_RXP17",
@@ -239,5 +240,7 @@
     "onewire": [],
     "can": [],
     "i2s": [],
-    "i2cslave": []
+    "i2cslave": [],
+    "jtag": [],
+    "dht": []
 }

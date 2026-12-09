@@ -2,9 +2,9 @@
 PERIPLEX GPIO
 #############
 
-This section explains how to interact with the ``GPIO's`` controller generated on Vaaman via Periplex.
+This section explains how to interact with the ``GPIO`` controllers generated on Vaaman via Periplex.
 
-How to Generate GPIO's on the Vaaman ?
+How to Generate GPIOs on the Vaaman ?
 =====================================
 
 1. **Create the json file:**
@@ -17,8 +17,9 @@ How to Generate GPIO's on the Vaaman ?
    .. code-block:: json
 
       {
+         "DRAM_STATUS": "NO",
          "uart": [],
-         "i2c": [],
+         "i2cmaster": [],
          "gpio": [
             {
                   "id": 0,
@@ -82,7 +83,9 @@ How to Generate GPIO's on the Vaaman ?
          "onewire": [],
          "can": [],
          "i2s": [],
-         "i2cslave": []
+         "i2cslave": [],
+         "jtag": [],
+         "dht": []
       }
 
 2. **Run the periplex-sync command:**
@@ -98,7 +101,7 @@ How to Generate GPIO's on the Vaaman ?
 3. **Reboot the board:**
 
    - After rebooting, all configurations have been successfully applied.
-   - You will get the ``5-GPIO`` controller devices generated through Periplex like this:
+   - You will get the ``5 GPIO`` controller devices generated through Periplex like this:
 
    .. raw:: html
 
@@ -133,7 +136,7 @@ How to Generate GPIO's on the Vaaman ?
          <span style="color:red;">gpiochip8</span>        mapper        rk_cec        tty23      tty48  usb-ffs   vcsa7
       </pre>
 
-How to interact with the generated GPIO's ?
+How to interact with the generated GPIOs ?
 ===========================================
 
 The Periplex platform dynamically exposes GPIO controllers as ``gpiochip`` devices, which can be accessed via paths like:
@@ -154,7 +157,7 @@ To use the gpioset and gpioget commands, you need to install the libgpiod packag
 
 .. code-block::
 
-   sudo apt install libgpiod-utils
+   sudo apt install libgpiod-dev libgpiod2 gpiod
 
 Each ``gpiochip`` represents a bank of GPIO pins. For example, ``gpiochip6`` contains pins 1 to 8.
 
@@ -164,7 +167,7 @@ Each ``gpiochip`` represents a bank of GPIO pins. For example, ``gpiochip6`` con
 
    .. code-block::
 
-      gpioinfo
+      sudo gpioinfo
 
 2. **Setting GPIO Pin Values:**
 
@@ -172,7 +175,7 @@ Each ``gpiochip`` represents a bank of GPIO pins. For example, ``gpiochip6`` con
 
    .. code-block::
    
-         gpioset gpiochip6 <pin_number>=<value>
+         sudo gpioset gpiochip6 <pin_number>=<value>
 
    - ``<pin_number>``: The pin number (1 to 8).
    - ``<value>``:
@@ -183,19 +186,19 @@ Each ``gpiochip`` represents a bank of GPIO pins. For example, ``gpiochip6`` con
 
    .. code-block::
          
-      gpioset gpiochip6 1=0
+      sudo gpioset gpiochip6 1=0
 
    - For example, Set pin ``3`` to ``HIGH``:
 
    .. code-block::
 
-      gpioset gpiochip6 3=1
+      sudo gpioset gpiochip6 3=1
 
    - For example, Set multiple pins at once:
 
    .. code-block::
 
-      gpioset gpiochip6 2=1 4=0
+      sudo gpioset gpiochip6 2=1 4=0
 
 3. **Reading GPIO Pin Values**
 
@@ -203,13 +206,13 @@ Each ``gpiochip`` represents a bank of GPIO pins. For example, ``gpiochip6`` con
 
    .. code-block::
 
-      gpioget gpiochip6 <pin_number>
+      sudo gpioget gpiochip6 <pin_number>
 
    - For example, Get the value of pin ``5``:
 
    .. code-block::
 
-      gpioget gpiochip6 5
+      sudo gpioget gpiochip6 5
 
    - It will output either ``0`` (LOW) or ``1`` (HIGH).
 

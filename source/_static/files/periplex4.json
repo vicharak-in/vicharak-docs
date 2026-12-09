@@ -1,4 +1,5 @@
 {
+    "DRAM_STATUS": "NO",
     "uart": [
         {
             "id": 0,
@@ -201,7 +202,7 @@
             "RX": "GPIOB_TXP19"
         }
     ],
-    "i2c": [],
+    "i2cmaster": [],
     "gpio": [],
     "pwm": [],
     "ws": [],
@@ -209,5 +210,7 @@
     "onewire": [],
     "can": [],
     "i2s": [],
-    "i2cslave": []
+    "i2cslave": [],
+    "jtag": [],
+    "dht": []
 }

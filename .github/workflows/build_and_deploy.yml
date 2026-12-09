@@ -16,9 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # Install dependencies and build the docs
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Setting Up Python Version
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
       - name: Installing pipenv
@@ -30,7 +30,7 @@ jobs:
 
           # Copy it to the server
       - name: Copying build/html/ to remote server
-        uses: appleboy/scp-action@v0.1.7
+        uses: appleboy/scp-action@v1.0.0
         with:
           host: ${{ secrets.HOST }}
           username: ${{ secrets.USERNAME }}
