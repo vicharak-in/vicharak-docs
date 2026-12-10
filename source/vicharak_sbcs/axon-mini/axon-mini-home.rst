@@ -38,6 +38,7 @@ The **Axon Mini Computer** (SBC) is powered by Qualcomm's **QCS6490**. Modular a
    Display Interface  <display/index>
    Audio Interface <audio/index>
    Video Interface  <axon-mini-video/index>
+   NPU Guide <npu-guide/index>
    OS Configuration <axon-mini-os-configuration/index>
    Frequently Asked Questions <axon-mini-faq>
 
