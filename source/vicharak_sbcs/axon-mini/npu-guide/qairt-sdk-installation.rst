@@ -136,6 +136,7 @@ This keeps the same directory layout, so the variables below work unchanged.
    ARCH=aarch64-oe-linux-gcc11.2
    export LD_LIBRARY_PATH=$SDK/lib/$ARCH
    export ADSP_LIBRARY_PATH="$SDK/lib/hexagon-v68/unsigned;/usr/lib/rfsa/adsp"
+   sudo cp "$SDK/lib/hexagon-v68/unsigned/libQnnHtpV68Skel.so" /usr/lib/rfsa/adsp/
 
 4.2 What each one does
 ----------------------
