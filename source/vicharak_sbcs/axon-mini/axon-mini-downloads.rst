@@ -13,7 +13,7 @@ OS Images
     - - **Operating System**
       - **Variant**
     - - Debian
-      - `Trixie 13 (eMMC) <https://downloads.vicharak.in/vicharak-axon-mini/debian/13_trixie/V1.0.0_vicharak_axon-mini_7.1.0_01122026-Debian13-emmc.tar.xz>`_
+      - `Trixie 13 (eMMC) <https://downloads.vicharak.in/vicharak-axon-mini/debian/13_trixie/>`_
     - - Ubuntu
       - **Coming Soon**
     - - Community Images
