@@ -121,26 +121,26 @@ How to use GPIO Pins as PWM Protocol ?
     │  [ ] Enable IMX219 camera on CSI0 Vaaman 2 v0.1                                          │
     │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman 2 v0.1                           │
     │  [ ] Enable IMX219 camera on CSI1 Vaaman 2 v0.1                                          │
-    │  [ ] Enable I2C2 M1 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C2 M4 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C4 M3 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M0 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M3 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C7 M3 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
     │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman 2 v0.1                                    │
     │  [ ] Enable OV5647 camera on CSI0 beta Vaaman 2 v0.1                                     │
     │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman 2 v0.1                                    │
     │  [ ] Enable OV5647 camera on CSI1 beta Vaaman 2 v0.1                                     │                                                      
-    │  [ ] Enable PWM0 M2 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [*] Enable PWM1 M2 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM8 M2 on 30-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM13 M2 on 30-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM14 M1 on 30-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM15 M1 on 30-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [*] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
     │  [ ] Enable SATA0 on Combo PHY0 Vaaman 2 v0.1                                            │
-    │  [ ] Enable SPI4 on 30-Pin GPIO Header Vaaman 2 v0.1                                     │
-    │  [ ] Enable UART1 M1 on 30-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable UART6 M1 on 30-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman 2 v0.1                                     │
+    │  [ ] Enable UART1 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
     │  [ ] Enable External Antenna for WiFi Vaaman 2 v0.1                                      │
     │                                                                                          │
     │                     <Ok>                         <Cancel>                                │

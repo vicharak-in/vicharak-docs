@@ -1,4 +1,3 @@
-
 ########
 UART
 ########
@@ -88,24 +87,32 @@ How to use GPIO Pins as UART Protocol ?
     ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
     │ Please select overlays:                                                                  │
     │                                                                                          │
-    │  [ ] Enable DP connector-split mode Vaaman 2 V0.3                                            │
-    │  [ ] Enable RasPi Camera V1.3 (OV5647) on CSI0 D0,1 dphy1 Vaaman 2 V0.3                      │
-    │  [ ] Enable RasPi Camera V1.3 (OV5647) on CSI0 D2,3 dphy2 Vaaman 2 V0.3                      │
-    │  [ ] Enable RasPi Camera V1.3 (OV5647) on CSI1 D0,1 dphy4 Vaaman 2 V0.3                      │
-    │  [ ] Enable RasPi Camera V1.3 (OV5647) on CSI1 D2,3 dphy5 Vaaman 2 V0.3                      │
-    │  [ ] Enable RasPi Camera V1.3 (OV5647) on dphy RX0 Vaaman 2 V0.3                             │
-    │  [ ] Enable RasPi camera V1.3 (OV5647) on dphy RX1 Vaaman 2 V0.3                             │
-    │  [ ] Enable I2C1 on 30-Pin GPIO Header Vaaman 2 V0.3                                         │
-    │  [ ] Enable I2C2 on 30-Pin GPIO Header Vaaman 2 V0.3                                         │
-    │  [ ] Enable I2C5 on 30-Pin GPIO Header Vaaman 2 V0.3                                         │
-    │  [ ] Enable I2C7 on 30-Pin GPIO Header Vaaman 2 V0.3                                         │
-    │  [ ] Enable PWM0 on 30 Pin GPIO Header Vaaman 2 V0.3                                         │
-    │  [ ] Enable PWM1_M0 on 30 Pin GPIO Header Vaaman 2 V0.3                                      │
-    │  [ ] Enable PWM1_M0 on 30 Pin GPIO Header Vaaman 2 V0.3                                      │
-    │  [*] Enable UART1 on 30 Pin GPIO Header Vaaman 2 V0.3                                        │
-    │  [ ] Enable UART6 on 30 Pin GPIO Header Vaaman 2 V0.3                                        │
-    │  [ ] Enable Waveshare 4inch DSI LCD DPHY TX0 Vaaman 2 V0.3                                   │
-    │  [ ] Enable Waveshare 4inch DSI LCD DPHY TX1 Vaaman 2 V0.3                                   │
+    │  [ ] Enable CAN1 M1 Vaaman 2 v0.1                                                        │
+    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman 2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI0 Vaaman 2 v0.1                                          │
+    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman 2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI1 Vaaman 2 v0.1                                          │
+    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman 2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman 2 v0.1                                     │
+    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman 2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman 2 v0.1                                     │
+    │  [ ] Enable PWM fan Vaaman 2 v0.1                                                        │
+    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
+    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable SATA0 on Combo PHY0 Vaaman 2 v0.1                                            │
+    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman 2 v0.1                                     │
+    │  [*] Enable UART1 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
     │                                                                                          │
     │                                                                                          │
     │                                                                                          │
@@ -290,4 +297,4 @@ Running the Serial Console Program
     
             3. Click on the **Open** button to open the serial console.
     
-            4. You will now be able to access the serial console. 
+            4. You will now be able to access the serial console.
