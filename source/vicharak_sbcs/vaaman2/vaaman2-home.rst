@@ -13,8 +13,8 @@ Overall, its an amazing tool if you want to create innovative solutions that req
     .. grid-item::
 
         .. image:: /_static/images/rk3588-vaaman2/vaaman2-top.webp
-                :width: 100%
-                :alt: vaaman2 top
+           :width: 100%
+           :alt: Vaaman 2 top view
 
 .. toctree::
    :glob:
@@ -25,6 +25,8 @@ Overall, its an amazing tool if you want to create innovative solutions that req
 
    Overview <vaaman2-overview>
    Getting Started <vaaman2-getting-started>
+   Power <vaaman2-power>
+   Maskrom Mode <vaaman2-maskrom-mode>
    Vaaman 2 Linux Documentation <vaaman2-linux/index>
    Connectivity <connectivity/index>
    Storage <storage/index>
