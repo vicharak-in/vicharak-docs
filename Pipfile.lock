@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "0300608c5d72b6d3cb21a29a5e99a6a5b079beaf5025f8d34b8980ddb97195e0"
+            "sha256": "aed5233a9f1fd0b4309507f68c33d6b6140b536a92ae1da2fee2d00e09fe1c5f"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -189,12 +189,12 @@
         },
         "linkify-it-py": {
             "hashes": [
-                "sha256:3adc40eb5af300b2605fcfdb968c24e1d780a90f1f2221af7c15e5111e94d443",
-                "sha256:907acd2d17ac1fbb9ddb62c8957ccbd6158cac602231a15c3b0cd1e215f03cee"
+                "sha256:76dbb86d1bc02155169817394dd69a10ea62629f60be8b95070b706c6f36173e",
+                "sha256:ad74eb256c2a9512b08a6996607ab18f572a77b0b1b8ca89a39325be6d2a7be7"
             ],
             "index": "pypi",
             "markers": "python_version >= '3.10'",
-            "version": "==2.2.0"
+            "version": "==2.2.1"
         },
         "markdown-it-py": {
             "hashes": [
@@ -578,14 +578,6 @@
             ],
             "markers": "python_version >= '3.9'",
             "version": "==4.16.0"
-        },
-        "uc-micro-py": {
-            "hashes": [
-                "sha256:3603a3859af53e5a39bc7677713c78ea6589ff188d70f4fee165db88e22b242c",
-                "sha256:c53691e495c8db60e16ffc4861a35469b0ba0821fe409a8a7a0a71864d33a811"
-            ],
-            "markers": "python_version >= '3.10'",
-            "version": "==2.0.0"
         },
         "urllib3": {
             "hashes": [
