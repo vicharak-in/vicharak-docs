@@ -8,5 +8,4 @@ Audio Interface
 
    Audio Jack <audio-jack>
    Speakers <speaker>
-   Analog Mic <analog>
    Digital MIC <digital-mic>

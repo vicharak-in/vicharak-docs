@@ -50,10 +50,6 @@ Entering Maskrom Mode
    hold ``MASKROM_KEY``.
 5. Release the ``MASKROM_KEY``.
 
-.. image:: ../../_static/images/rk3588-vaaman2/vaaman2-maskrom-mode-step.webp
-   :width: 80%
-   :alt: Connecting the USB-C cable and entering Maskrom mode
-
 The board now stays in Maskrom mode and waits for the host tool.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-maskrom-key.webp
