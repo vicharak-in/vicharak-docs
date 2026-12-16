@@ -21,3 +21,4 @@ Start with the SDK setup, then try any of the demos.
    run-llm-using-genie
    run-litert-models
    qai-appbuilder
+   gpu-npu-usage-monitoring
