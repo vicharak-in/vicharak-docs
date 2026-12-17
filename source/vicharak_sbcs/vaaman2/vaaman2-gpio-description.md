@@ -80,37 +80,47 @@ or assigned to a GPIO at a time.
 
 <div style="font-size: 11px; overflow-x: auto;">
 
-| Pin | Signal | GPIO number | Pin | Signal | GPIO number |
-| :-: | :----- | :---------: | :-: | :----- | :---------: |
-| 1  | 20V                              | -  | 2  | GPIO0_B6 (UART2_RX_M0 debug) | 14 |
-| 3  | 20V                              | -  | 4  | GPIO0_B5 (UART2_TX_M0 debug) | 13 |
-| 5  | GND                              | -  | 6  | GND                          | -  |
-| 7  | GPIO4_B3                         | 139 | 8  | GPIO2_B6#                    | 78 |
-| 9  | GPIO4_B2                         | 138 | 10 | GPIO2_B7                     | 79 |
-| 11 | GND                              | -  | 12 | GND                          | -  |
-| 13 | 5V                               | -  | 14 | GPIO2_C1                     | 81 |
-| 15 | 5V                               | -  | 16 | GPIO2_C0                     | 80 |
-| 17 | GND                              | -  | 18 | GPIO1_B6                     | 46 |
-| 19 | GPIO1_A1                         | 33 | 20 | GPIO1_B7                     | 47 |
-| 21 | GPIO1_A0                         | 32 | 22 | GND                          | -  |
-| 23 | GPIO1_A2                         | 34 | 24 | 3.3V                         | -  |
-| 25 | GPIO1_A3                         | 35 | 26 | 1.8V                         | -  |
-| 27 | 3.3V                             | -  | 28 | GPIO_I/O5 (I/O expander)     | -  |
-| 29 | 3.3V                             | -  | 30 | GPIO_I/O7 (I/O expander)     | -  |
-| 31 | GND                              | -  | 32 | GPIO_I/O6 (I/O expander)     | -  |
-| 33 | GPIO0_C4                         | 20 | 34 | GND                          | -  |
-| 35 | GPIO0_C5                         | 21 | 36 | SARADC_3                     | -  |
-| 37 | SARADC_1                         | -  | 38 | SARADC_4                     | -  |
-| 39 | SARADC_2                         | -  | 40 | GND                          | -  |
+| GPIO number | Function4 | Function3 | Function2 | Function1 | PWR/GND | GPIO | Pin# | Pin# | GPIO | PWR/GND | Function1 | Function2 | Function3 | Function4 | GPIO number |
+| :---------: | :-------: | :-------: | :-------: | :-------: | :-----: | :--------: | :--------------------------: | :--------------------------: | :--------: | :-----: | :----------------------------------------: | :----------: | :--------: | :--------: | :---------: |
+|  |  |  |  |  | <div class='red'>20V</div> |  | <div class='red'>1</div> | <div class='orange'>2</div> | <div class='cyan'>GPIO0_B6</div> |  | <div class='green'>UART2_RX_M0 (DBG)</div> |  |  |  | 14 |
+|  |  |  |  |  | <div class='red'>20V</div> |  | <div class='red'>3</div> | <div class='orange'>4</div> | <div class='cyan'>GPIO0_B5</div> |  | <div class='green'>UART2_TX_M0 (DBG)</div> |  |  |  | 13 |
+|  |  |  |  |  | <div class='black'>GND</div> |  | <div class='black'>5</div> | <div class='black'>6</div> |  | <div class='black'>GND</div> |  |  |  |  |  |
+| 139 | <div class='yellow'>CAN1_TX_M1</div> | <div class='purple'>PWM15_IR_M1</div> |  | <div class='orange'>I2C7_SDA_M3</div> |  | <div class='cyan'>GPIO4_B3</div> | <div class='green'>7</div> | <div class='green'>8</div> | <div class='cyan'>GPIO3_C7</div> |  |  | <div class='orange'>I2C5_SCL_M0</div> |  |  | 119 |
+| 138 | <div class='yellow'>CAN1_RX_M1</div> | <div class='purple'>PWM14_M1</div> |  | <div class='orange'>I2C7_SCL_M3</div> |  | <div class='cyan'>GPIO4_B2</div> | <div class='green'>9</div> | <div class='green'>10</div> | <div class='cyan'>GPIO3_D0</div> |  |  | <div class='orange'>I2C5_SDA_M0</div> |  | <div class='purple'>PWM8_M2</div> | 120 |
+|  |  |  |  |  | <div class='black'>GND</div> |  | <div class='black'>11</div> | <div class='black'>12</div> |  | <div class='black'>GND</div> |  |  |  |  |  |
+|  |  |  |  |  | <div class='red'>5V</div> |  | <div class='red'>13</div> | <div class='green'>14</div> | <div class='cyan'>GPIO2_C1</div> |  |  | <div class='orange'>I2C2_SCL_M1</div> |  |  | 81 |
+|  |  |  |  |  | <div class='red'>5V</div> |  | <div class='red'>15</div> | <div class='green'>16</div> | <div class='cyan'>GPIO2_C0</div> |  |  | <div class='orange'>I2C2_SDA_M1</div> |  |  | 80 |
+|  |  |  |  |  | <div class='black'>GND</div> |  | <div class='black'>17</div> | <div class='green'>18</div> | <div class='cyan'>GPIO1_B6</div> |  | <div class='green'>UART1_TX_M1</div> | <div class='orange'>I2C5_SCL_M3</div> |  |  | 46 |
+| 33 |  | <div class='teal'>SPI4_MOSI_M2</div> | <div class='orange'>I2C2_SCL_M4</div> | <div class='green'>UART6_TX_M1</div> |  | <div class='cyan'>GPIO1_A1</div> | <div class='green'>19</div> | <div class='green'>20</div> | <div class='cyan'>GPIO1_B7</div> |  | <div class='green'>UART1_RX_M1</div> | <div class='orange'>I2C5_SDA_M3</div> |  | <div class='purple'>PWM13_M2</div> | 47 |
+| 32 |  |  |  |  |  | <div class='cyan'>GPIO1_A0</div> | <div class='green'>21</div> | <div class='black'>22</div> |  | <div class='black'>GND</div> |  |  |  |  |  |
+| 34 | <div class='purple'>PWM0_M2</div> | <div class='teal'>SPI4_CLK_M2</div> | <div class='orange'>I2C4_SDA_M3</div> | <div class='green'>UART6_RTSN_M1</div> |  | <div class='cyan'>GPIO1_A2</div> | <div class='green'>23</div> | <div class='red'>24</div> |  | <div class='red'>1.8V</div> |  |  |  |  |  |
+| 35 | <div class='purple'>PWM1_M2</div> | <div class='teal'>SPI4_CS0_M2</div> | <div class='orange'>I2C4_SCL_M3</div> | <div class='green'>UART6_CTSN_M1</div> |  | <div class='cyan'>GPIO1_A3</div> | <div class='green'>25</div> | <div class='red'>26</div> |  | <div class='red'>1.8V</div> |  |  |  |  |  |
+|  |  |  |  |  | <div class='red'>3.3V</div> |  | <div class='red'>27</div> | <div class='orange'>28</div> | <div class='pink'>GPIO_I/O5</div> |  |  |  |  |  | - |
+|  |  |  |  |  | <div class='red'>3.3V</div> |  | <div class='red'>29</div> | <div class='orange'>30</div> | <div class='pink'>GPIO_I/O7</div> |  |  |  |  |  | - |
+|  |  |  |  |  | <div class='black'>GND</div> |  | <div class='black'>31</div> | <div class='orange'>32</div> | <div class='pink'>GPIO_I/O6</div> |  |  |  |  |  | - |
+| 20 |  |  |  |  |  | <div class='cyan'>GPIO0_C4</div> | <div class='green'>33</div> | <div class='black'>34</div> |  | <div class='black'>GND</div> |  |  |  |  |  |
+| 21 |  |  |  |  |  | <div class='cyan'>GPIO0_C5</div> | <div class='green'>35</div> | <div class='orange'>36</div> | <div class='cyan'>SARADC_3</div> |  |  |  |  |  | - |
+| - |  |  |  |  |  | <div class='cyan'>SARADC_1</div> | <div class='orange'>37</div> | <div class='orange'>38</div> | <div class='cyan'>SARADC_4</div> |  |  |  |  |  | - |
+| - |  |  |  |  |  | <div class='cyan'>SARADC_2</div> | <div class='orange'>39</div> | <div class='black'>40</div> |  | <div class='black'>GND</div> |  |  |  |  |  |
 
 </div>
 
 :::{note}
 
+- Only one alternate function can be active on a pin at a time. The table above
+  lists every function multiplexed on each pin of the RK3588 SoC header.
+- **Colour coding:** pin numbers are highlighted as
+  <span class="red">power</span>, <span class="black">ground</span>,
+  <span class="green">GPIO</span>, and <span class="orange">special</span>
+  (UART2 debug, I/O expander, and SARADC). Function cells are grouped by
+  interface: <span class="green">UART</span>, <span class="orange">I2C</span>,
+  <span class="teal">SPI</span>, <span class="purple">PWM</span>,
+  <span class="yellow">CAN</span>, <span class="cyan">GPIO/SARADC</span>, and
+  <span class="pink">I/O expander GPIO</span>.
 - Pins 2 and 4 are used by `UART2` for the serial debug console by default.
   They can be used as GPIOs (`GPIO0_B6` and `GPIO0_B5`) if UART2 is not needed.
 - Pins 28, 30, and 32 are connected to an I/O expander and can only be used as
-  GPIOs.
+  GPIOs. They do not have RK3588 GPIO numbers.
 - Pins 36, 37, 38, and 39 are SARADC inputs and cannot be used as digital GPIOs.
 - All pins, except the power, ground, I/O expander, and SARADC pins, are
   directly connected to the System-on-Chip (SoC).
@@ -128,28 +138,28 @@ or assigned to a GPIO at a time.
 
 <div style="font-size: 11px; overflow-x: auto;">
 
-| Pin | Signal | Pin | Signal |
-| :-: | :----- | :-: | :----- |
-| 1  | TCK                       | 2  | 5V                    |
-| 3  | TDI                       | 4  | 5V                    |
-| 5  | TDO                       | 6  | GND                   |
-| 7  | TMS                       | 8  | 5V                    |
-| 9  | GND                       | 10 | GND                   |
-| 11 | GND                       | 12 | GND                   |
-| 13 | 3.3V                      | 14 | 1.8V                  |
-| 15 | GND                       | 16 | 1.8V                  |
-| 17 | 1.8V                      | 18 | GND                   |
-| 19 | GPIOT_12_CDO2_EXTFB_P     | 20 | GPIOB_P_12_EXTFB      |
-| 21 | GPIOT_12_CDO3_N           | 22 | GND                   |
-| 23 | GPIOT_16_CLK19_N          | 24 | GPIOR_45_N#           |
-| 25 | GND                       | 26 | GND                   |
-| 27 | GPIOR_66                  | 28 | GPIOT_11_N#           |
-| 29 | 3.3V                      | 30 | 3.3V                  |
-| 31 | GND                       | 32 | GND                   |
-| 33 | PMOD_GPIO4                | 34 | PMOD_GPIO8            |
-| 35 | PMOD_GPIO3                | 36 | PMOD_GPIO7            |
-| 37 | PMOD_GPIO2_PWM            | 38 | PMOD_GPIO6_PWM        |
-| 39 | PMOD_GPIO1                | 40 | PMOD_GPIO5            |
+| Signal | PWR/GND | Pin# | Pin# | PWR/GND | Signal |
+| :----------------------------------------: | :-----: | :--------------------------: | :--------------------------: | :-----: | :----------------------------------------: |
+| <div class='cyan'>TCK</div> |  | <div class='orange'>1</div> | <div class='red'>2</div> | <div class='red'>5V</div> |  |
+| <div class='cyan'>TDI</div> |  | <div class='orange'>3</div> | <div class='red'>4</div> | <div class='red'>5V</div> |  |
+| <div class='cyan'>TDO</div> |  | <div class='orange'>5</div> | <div class='black'>6</div> | <div class='black'>GND</div> |  |
+| <div class='cyan'>TMS</div> |  | <div class='orange'>7</div> | <div class='red'>8</div> | <div class='red'>5V</div> |  |
+|  | <div class='black'>GND</div> | <div class='black'>9</div> | <div class='black'>10</div> | <div class='black'>GND</div> |  |
+|  | <div class='black'>GND</div> | <div class='black'>11</div> | <div class='black'>12</div> | <div class='black'>GND</div> |  |
+|  | <div class='red'>3.3V</div> | <div class='red'>13</div> | <div class='red'>14</div> | <div class='red'>1.8V</div> |  |
+|  | <div class='black'>GND</div> | <div class='black'>15</div> | <div class='red'>16</div> | <div class='red'>1.8V</div> |  |
+|  | <div class='red'>1.8V</div> | <div class='red'>17</div> | <div class='black'>18</div> | <div class='black'>GND</div> |  |
+| <div class='cyan'>GPIOT_12_CDO2_EXTFB_P</div> |  | <div class='green'>19</div> | <div class='green'>20</div> |  | <div class='cyan'>GPIOB_P_12_EXTFB</div> |
+| <div class='cyan'>GPIOT_12_CDO3_N</div> |  | <div class='green'>21</div> | <div class='black'>22</div> | <div class='black'>GND</div> |  |
+| <div class='cyan'>GPIOT_16_CLK19_N</div> |  | <div class='green'>23</div> | <div class='green'>24</div> |  | <div class='cyan'>GPIOR_45_N</div> |
+| <div class='cyan'>GPIOT_16_CLK19_P</div> |  | <div class='green'>25</div> | <div class='black'>26</div> | <div class='black'>GND</div> |  |
+| <div class='cyan'>GPIOB_N_11</div> |  | <div class='green'>27</div> | <div class='green'>28</div> |  | <div class='cyan'>GPIOT_11_N</div> |
+|  | <div class='red'>3.3V</div> | <div class='red'>29</div> | <div class='red'>30</div> | <div class='red'>3.3V</div> |  |
+|  | <div class='black'>GND</div> | <div class='black'>31</div> | <div class='black'>32</div> | <div class='black'>GND</div> |  |
+| <div class='cyan'>PMOD_GPIO4</div> |  | <div class='green'>33</div> | <div class='green'>34</div> |  | <div class='cyan'>PMOD_GPIO8</div> |
+| <div class='cyan'>PMOD_GPIO3</div> |  | <div class='green'>35</div> | <div class='green'>36</div> |  | <div class='cyan'>PMOD_GPIO7</div> |
+| <div class='cyan'>PMOD_GPIO2_PWM</div> |  | <div class='green'>37</div> | <div class='green'>38</div> |  | <div class='cyan'>PMOD_GPIO6_PWM</div> |
+| <div class='cyan'>PMOD_GPIO1</div> |  | <div class='green'>39</div> | <div class='green'>40</div> |  | <div class='cyan'>PMOD_GPIO5</div> |
 
 </div>
 
@@ -159,8 +169,11 @@ or assigned to a GPIO at a time.
   `TMS`).
 - Pins 33 to 40 follow the PMOD pinout. Pins 37 and 38 additionally support PWM.
 - The I/O pins on this header are connected to the FPGA, not to the RK3588 SoC.
-- `#` marks a signal as active-low, matching the `_N` suffix used in the
-  schematic signal names.
+- `_N` marks a signal as active-low.
+- **Colour coding:** pin numbers are highlighted as
+  <span class="red">power</span>, <span class="black">ground</span>,
+  <span class="green">FPGA GPIO/PMOD</span>, and <span class="orange">JTAG</span>.
+  Signal cells are highlighted in <span class="cyan">cyan</span>.
 :::
 
 (vaaman2-gpio-transaction)=
