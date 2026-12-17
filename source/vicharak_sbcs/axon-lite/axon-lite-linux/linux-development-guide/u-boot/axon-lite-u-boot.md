@@ -11,10 +11,9 @@ U-boot Version : 1.1.12
 This section explains how to obtain U-Boot from APT sources and the additional features supported exclusively in these package builds.
 
 ### Features Exclusive to APT U-Boot Packages
-- **HDMI Console & Bootmenu Support**: Users can access U-Boot logs, the console, and the bootmenu on a display connected with HDMI TX0.
 - **Keyboard Shortcuts**:
-  - To enter the U-Boot console, start pressing Ctrl + C continuously as soon as the vicharak logo appears on the screen. This will allow you to configure the boot process.
-  - To enter the U-Boot bootmenu, start pressing Ctrl + Q continuously as soon as the Vicharak logo appears on the screen. This will allow you to choose the storage device to boot from and also enables the user to select the default boot target device for subsequent boots using Shift + D.
+  - To enter the U-Boot console, start pressing Ctrl + C continuously in the UART console as soon as U-Boot starts booting. This will allow you to configure the boot process.
+  - To enter the U-Boot bootmenu, start pressing Ctrl + Q continuously in the UART console as soon as U-Boot starts booting. This will allow you to choose the storage device to boot from and also enables the user to select the default boot target device for subsequent boots using Shift + D.
 
 ````markdown
 
@@ -72,7 +71,6 @@ To ensure Axon Lite boots from the same storage medium after first boot:
 
 | Feature                       | Description                                        |
 | ----------------------------- | -------------------------------------------------- |
-| HDMI Console Support          | U-Boot interaction using HDMI and USB keyboard     |
 | Multiple Boot Device Support  | Boot from USB, NVMe, SD Card, or eMMC              |
 | Interactive Boot Menu         | Choose boot source during startup                  |
 | Default Boot Source Selection | Configure persistent boot priority using Shift + D |
