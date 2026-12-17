@@ -71,6 +71,26 @@ body {
 	background-color: orange;
 }
 
+.purple {
+	color: #fff;
+	background-color: #6a1b9a;
+}
+
+.teal {
+	color: #fff;
+	background-color: #00796b;
+}
+
+.cyan {
+	color: #000;
+	background-color: #0dcaf0;
+}
+
+.pink {
+	color: #fff;
+	background-color: #c2185b;
+}
+
 :target {
 	animation: highlight 1s ease;
 }

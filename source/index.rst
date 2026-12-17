@@ -12,11 +12,15 @@
 Welcome to Vicharak's documentation!
 ####################################
 
-Vicharak offers a comprehensive range of single-board computers (SBCs) across the Vaaman and Axon families, powered by leading processors including the RK3399, RK3588, RK3576, and QCS6490. Designed for both hobbyists and professionals, our SBCs deliver exceptional performance and versatility for applications spanning IoT, AI/ML, embedded systems, and multimedia processing.
+Vicharak offers a comprehensive range of single-board computers (SBCs) across the Vaaman, Vaaman 2 and Axon families, powered by leading processors including the RK3399, RK3588, RK3576, and QCS6490. Designed for both hobbyists and professionals, our SBCs deliver exceptional performance and versatility for applications spanning IoT, AI/ML, embedded systems, and multimedia processing.
 
 .. |vaaman_top| image:: _static/images/rk3399-vaaman/Vaaman-top.webp
    :width: 80%
    :alt: vaaman top
+
+.. |vaaman2_top| image:: _static/images/rk3588-vaaman2/vaaman2-top-cropped.webp
+   :width: 100%
+   :alt: vaaman2 top
 
 .. |axon_top| image:: _static/images/rk3588-axon/axon-top.webp
    :width: 80%
@@ -38,6 +42,13 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
        :shadow: md
 
        |vaaman_top|
+
+    .. grid-item-card:: Vaaman 2 SBC
+       :link: vicharak_sbcs/vaaman2/vaaman2-home
+       :link-type: doc
+       :shadow: md
+
+       |vaaman2_top|
 
     .. grid-item-card:: Axon SBC
        :link: vicharak_sbcs/axon/axon-home
@@ -67,6 +78,7 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
    :maxdepth: 5
 
    Vaaman SBC <vicharak_sbcs/vaaman/vaaman-home>
+   Vaaman 2 SBC <vicharak_sbcs/vaaman2/vaaman2-home>
    Axon SBC <vicharak_sbcs/axon/axon-home>
    Axon Lite SBC <vicharak_sbcs/axon-lite/axon-lite-home>
    Axon Mini SBC <vicharak_sbcs/axon-mini/axon-mini-home>
@@ -77,6 +89,7 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
    :caption: Downloads
 
    Vaaman Downloads <vicharak_sbcs/vaaman/vaaman-downloads>
+   Vaaman 2 Downloads <vicharak_sbcs/vaaman2/vaaman2-downloads>
    Axon Downloads <vicharak_sbcs/axon/axon-downloads>
    Axon Lite Downloads <vicharak_sbcs/axon-lite/axon-lite-downloads>
    Axon Mini Downloads <vicharak_sbcs/axon-mini/axon-mini-downloads>
@@ -86,7 +99,8 @@ Vicharak offers a comprehensive range of single-board computers (SBCs) across th
    :caption: Accessories
    :titlesonly:
 
-   Vaaman Accessories <vicharak_sbcs/vaaman/vaaman-accessories> 
+   Vaaman Accessories <vicharak_sbcs/vaaman/vaaman-accessories>
+   Vaaman 2 Accessories <vicharak_sbcs/vaaman2/vaaman2-accessories>
    Axon Accessories <vicharak_sbcs/axon/axon-accessories>
    Axon Lite Accessories <vicharak_sbcs/axon-lite/axon-lite-accessories>
    Axon Mini Accessories <vicharak_sbcs/axon-mini/axon-mini-accessories>
