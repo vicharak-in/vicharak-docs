@@ -4,16 +4,10 @@ Speakers
 ############
 
 
-.. image:: /_static/images/rk3588-axon/axon-analog-speaker.webp
-   :width: 60%
-
 The vaaman2 users can connect broad range of speakers to the board. The vaaman2 board uses a ES8388 chip, which integrates a DAC (Digital-to-Analog Converter) and an ADC (Analog-to-Digital Converter) which provides a codec interfaces with the system via the I2S bus and is commonly used in designs requiring high-quality analog audio capture and playback.
 
 Hardware Interface
 ======================
-
-.. image:: /_static/images/rk3588-axon/axon-audio.webp
-   :width: 60%
 
 Speaker Specifications
 --------------------------
@@ -38,7 +32,7 @@ Follow these steps to connect and use speakers with the Vaaman 2 board.
 
 Connect your speaker to the Vaaman 2 board:
 
-* Speaker positive → Speaker output pin on Vaaman 2 (shown in image)
+* Speaker positive → Speaker output pin on Vaaman 2
 * Speaker negative → Vaaman 2 GND
 
 Ensure connections are secure and properly seated.
