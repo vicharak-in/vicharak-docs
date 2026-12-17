@@ -84,7 +84,7 @@ Mechanical Information
     - - Dimensions
       - 140mm x 90mm
     - - Weight
-      - 69 grams
+      - 110 grams
     - - Mounting holes
       - 4x M2.5 holes for easy installation
 

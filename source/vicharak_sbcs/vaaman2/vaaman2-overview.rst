@@ -37,10 +37,9 @@ The Vaaman 2 Single Board Computer (SBC) offers a range of hardware features, in
    * - **Type**
      - **Feature**
    * - Display
-     - | 2 X HDMI2.1 (maximum support upto `8K@60fps`)
+     - | 2 X HDMI 2.1 TX (maximum support upto `8K@60fps`)
        | 2 X DP1.4a (maximum support upto `8K@30fps`) multiplexed over Type C Alt Mode DisplyPort
-       | 2 X MIPI-DPHY TX (maximum support upto `4K@60fps`) 
-       | 1 X HDMI-IN (maximum support upto `4K@60fps`), supports HDCP 2.3
+       | 1 X HDMI RX / HDMI-IN (maximum support upto `4K@60fps`), supports HDCP 2.3
    * - FPGA
      - | Efinix Titanium Ti180 FPGA
        | Hardcored MIPI: 2 X MIPI 4-lane RX, 2 X MIPI 4-lane TX
@@ -65,12 +64,12 @@ The Vaaman 2 Single Board Computer (SBC) offers a range of hardware features, in
        | 1 X Headphone MIC input
        | 2 X Digital MIC input (I2S/PDM)
    * - Wireless 
-     - 6252B-SR Integrated RTL8852BS  WiFi6 2.4GHz/5GHz dual-band and Bluetooth 5.2
+     - | AMPAK AP6276S (Synaptics SYN43756) Wi-Fi 6E (802.11ax)
+       | 2.4GHz/5GHz/6GHz tri-band, 2x2 MIMO, up to 1200 Mbps and Bluetooth 5.4 / BLE
    * - Ethernet
      - 1 X RJ45, 10/100/1000Mbps(Realtek RTL8211F)
    * - Camera 
-     - | 4 X MIPI CSI [2 lanes] / 2 X MIPI CSI [4 lanes]  (2.5 Gbps)
-       | 2 X MIPI DPHY RX [4 lane] (4.5 Gbps)
+     - | 2 × MIPI CSI (CSI0, CSI1), [4 lanes] 2.5 Gbps per lane;
    * - Buttons and LEDs
      - | 1 X RESET button
        | 1 X POWERON button
@@ -78,11 +77,11 @@ The Vaaman 2 Single Board Computer (SBC) offers a range of hardware features, in
        | 1 X Maskrom key
        | 1 X STATUS LED
    * - PCIE     
-     - | 1 X PCIE Gen 3 [4 lane] with NVMe M.2 M-key (8Gbps)
-       | 2 X PCIE Gen 2 [1 lane] with FPC (5Gbps)
+     - | 1 X PCIE Gen 3.0 [4 lane] with NVMe M.2 M-key (8Gbps)
+       | 2 X PCIE Gen 2.0 [1 lane] with FPC (5Gbps)
    * - SATA
-     - | 1 X SATA3.0 [1 lane] with 22 pin standard connector
-       | 1 X SATA3.0 multiplexed with PCIe Gen2 FPC connector
+     - | 1 X SATA3.0 multiplexed with PCIe Gen2 FPC connector
+       | 1 X SATA3.0 [1 lane] with 22 pin standard connector
    * - USB 
      - | 2 X USB2.0,
        | 2 X TYPE-C Alt DisplayPort   
@@ -103,7 +102,7 @@ Physical Information
    * - **Property**
      - **Details**
    * - Weight
-     - 69 g
+     - 110 g
    * - Length
      - 140 mm
    * - Width
@@ -155,7 +154,7 @@ Vaaman 2 is designed to cater to a diverse audience, including but not limited t
     - **Ideal For**: Teaching computing technologies, programming, hardware-software integration
 
 **IoT Implementers:**
-    - **Leverage**: WiFi 6, Bluetooth 5.2, peripheral interfaces
+    - **Leverage**: Wi-Fi 6E, Bluetooth 5.4, peripheral interfaces
     - **Ideal For**: IoT projects, sensor integration, smart home solutions
 
 **Gaming and Entertainment:**
