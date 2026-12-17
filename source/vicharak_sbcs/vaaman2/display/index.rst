@@ -6,7 +6,7 @@ Vaaman 2 supports up to 4 independent displays simultaneously using the RK3588 d
 
 The RK3588 contains four internal display controllers called Video Ports (VP0, VP1, VP2, VP3). Each Video Port can drive one display output independently. Therefore, a maximum of four independent displays can be active at the same time.
 
-Physical display connectors on the board are mapped internally to these Video Ports through various display interfaces such as HDMI, DisplayPort, and MIPI-DSI.
+Physical display connectors on the board are mapped internally to these Video Ports through various display interfaces such as HDMI and DisplayPort.
 
 .. image:: /_static/images/rk3588-axon/axon-videoPorts.webp
    :width: 70%
@@ -54,7 +54,6 @@ Detailed documentation for each interface is provided below:
    :maxdepth: 3
 
    HDMI TX & RX 2.1  <display-interfaces>
-   MIPI DSI 2.0 <mipi-dsi>
    MIPI D-PHY (FPGA) <mipi-dphy>
    LVDS (FPGA) <lvds>
    Type-C DisplayPort 1.4a <type-c-dp>

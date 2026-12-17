@@ -11,7 +11,7 @@ The Efinix Titanium Ti180 FPGA on Vaaman 2 provides four MIPI D-PHY interfaces:
 
 These interfaces are routed to dedicated 30-pin FPC connectors and are intended
 for FPGA-based camera and display designs. They are independent of the RK3588
-MIPI CSI and DSI controllers.
+MIPI CSI controllers.
 
 .. list-table::
    :header-rows: 1
