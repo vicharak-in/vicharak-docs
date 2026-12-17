@@ -37,32 +37,9 @@
 
 .. grid:: 1 1 2 2
 
-    .. grid-item-card:: Raspberry Pi Camera Module
-       :link: vaaman2-accessories/accessory-raspi-cam
-       :link-type: doc
-       :shadow: md
-
-       OV5647 Camera Module for Vaaman 2
-       
     .. grid-item-card:: Active Heat-Sink 
        :link: vaaman2-accessories/fan
        :link-type: doc
        :shadow: md
 
        Active Cooling Heat-Sink For Processor
-
-    .. grid-item-card:: Vaaman 2 SATA Adapter Board
-       :link: vaaman2-accessories/vaaman2-sata
-       :link-type: doc
-       :shadow: md
-
-       Vaaman 2 SATA Adapter Board (V1.0 R0.3) for connecting SATA devices to Vaaman 2
-
-    .. grid-item-card:: Vaaman 2 PCIe to Ethernet Expension Board
-       :link: vaaman2-accessories/vaaman2-ethernet
-       :link-type: doc
-       :shadow: md
-
-       Vaaman 2 PCIe to Ethernet Expension Board (V1.0 R0.4) for network devices
-
-       **Coming Soon**
