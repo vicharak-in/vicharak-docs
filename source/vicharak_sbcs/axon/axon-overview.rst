@@ -79,6 +79,27 @@ Physical Information
 .. image:: ../../_static/images/rk3588-axon/axon-dimension.webp
    :width: 75%
 
+Thermal & Operating Environment
+-------------------------------
+
+.. list-table::
+   :widths: 30 40
+   :header-rows: 1
+
+   * - **Parameter**
+     - **Specification**
+   * - SoC Operating Temperature (RK3588)
+     - 0 °C to 80 °C (ambient)
+   * - SoC Maximum Junction Temperature
+     - < 125 °C (absolute maximum)
+   * - SBC Operating Ambient Temperature
+     - 0 °C to 50 °C (up to 60 °C with active cooling)
+   * - Ideal Environment Temperature
+     - 15 °C to 35 °C (non-condensing, with adequate airflow)
+
+.. note::
+   For sustained high-load CPU, GPU, or NPU workloads, using a passive or active heatsink is recommended to prevent thermal throttling.
+
 Axon is designed to cater to a diverse audience, including but not limited to:
 
 **Software Developers:**
