@@ -23,10 +23,6 @@ table for the available kernels.
   - Status
   - Git Link
 
-* - Kernel 5.10
-  - Stable
-  - https://github.com/vicharak-in/rockchip-linux-kernel/tree/master
-
 * - Kernel 6.1
   - Stable (Recommended)
   - https://github.com/vicharak-in/rockchip-linux-kernel/tree/6.1

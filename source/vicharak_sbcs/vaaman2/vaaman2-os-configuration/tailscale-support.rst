@@ -13,8 +13,6 @@ Tailscale Configutation
         sudo apt update
         sudo apt reinstall linux-image-6.1.75-vaaman2 linux-headers-6.1.75-vaaman2
 
-    You can also use Kernel linux-image-5.10.160-vaaman2.
-
 Tailscale Setup and Configuration on Linux
 ==============================================
 

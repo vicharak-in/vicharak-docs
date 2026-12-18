@@ -12,7 +12,7 @@ Specifications
 - Interface: PCIe 3.0 x4
 - Protocol: NVMe
 - Form factors supported: M-keyed NVMe drives (natively: 2280 and various lengths with hats: 2230/2242/2260 supported), more detailed info is provided below
-- Software support: Linux kernel with NVMe enabled (kernel 5.10 and 6.1.75)
+- Software support: Linux kernel with NVMe enabled (kernel 6.1.75)
 
 Hardware installation notes
 -------------------------------
