@@ -5,7 +5,7 @@ Wi-Fi
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-wifi-bt.webp
    :width: 80%
 
-Vicharak Vaaman 2 uses the **AMPAK AP6276S** Wi-Fi 6E and Bluetooth 5.4 module,
+Vicharak Vaaman2 uses the **AMPAK AP6276S** Wi-Fi 6E and Bluetooth 5.4 module,
 based on the **Synaptics SYN43756** chipset. It supports tri-band Wi-Fi 6E on
 2.4 GHz, 5 GHz, and 6 GHz with 2×2 MIMO and up to 1200 Mbps dual-stream data
 rates. Wi-Fi connects to the SoC over SDIO 3.0, while Bluetooth uses UART/PCM.
@@ -65,7 +65,7 @@ To use an external antenna through the U.FL connector:
    also want to use an external antenna for Bluetooth, enable its overlay as
    described on the :doc:`Bluetooth <bluetooth>` page.
 
-This document explains how to connect the Vaaman 2 to a Wi-Fi network on a
+This document explains how to connect the Vaaman2 to a Wi-Fi network on a
 Linux system using the following tools:
 
 - ``nmcli`` (NetworkManager CLI)

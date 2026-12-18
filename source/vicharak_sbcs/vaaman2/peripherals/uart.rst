@@ -5,7 +5,7 @@ UART
 
 .. variable
 
-.. _Vaaman 2 GPIO Header: https://docs.vicharak.in/vicharak_sbcs/vaaman2/vaaman2-gpio-description/#vaaman2-gpios-header
+.. _Vaaman2 GPIO Header: https://docs.vicharak.in/vicharak_sbcs/vaaman2/vaaman2-gpio-description/#vaaman2-gpios-header
 
 .. warning::
 
@@ -23,12 +23,12 @@ Introduction
 
 Many embedded boards provide the flexibility to configure GPIO pins to function as UART interfaces, enabling communication between the board and peripheral devices such as sensors, displays, and computers.
 
-This guide explains how to configure GPIO pins as UART on the Vaaman 2 40-pin SoC GPIO header. By converting GPIO pins into UART transmit (TX) and receive (RX) pins, the board can be used for serial communication, expanding the range of connected devices. This configuration is useful when there is no dedicated UART hardware interface available or when additional UART ports are needed.
+This guide explains how to configure GPIO pins as UART on the Vaaman2 40-pin SoC GPIO header. By converting GPIO pins into UART transmit (TX) and receive (RX) pins, the board can be used for serial communication, expanding the range of connected devices. This configuration is useful when there is no dedicated UART hardware interface available or when additional UART ports are needed.
 
-Vaaman 2 provides three UARTs on the 40-pin SoC GPIO header: ``UART2`` (pins 2 and 4) is enabled by default as the serial debug console, while ``UART1`` and ``UART6`` can be enabled through device-tree overlays. ``UART4`` is not available because all of its muxes are used by other functions.
+Vaaman2 provides three UARTs on the 40-pin SoC GPIO header: ``UART2`` (pins 2 and 4) is enabled by default as the serial debug console, while ``UART1`` and ``UART6`` can be enabled through device-tree overlays. ``UART4`` is not available because all of its muxes are used by other functions.
 
 .. tip::
-    To get more information on `Vaaman 2 GPIO Header`_. 
+    To get more information on `Vaaman2 GPIO Header`_. 
 
 How to use GPIO Pins as UART Protocol ?
 -------------------------------------------
@@ -80,39 +80,39 @@ How to use GPIO Pins as UART Protocol ?
 
 
 
-5. Select the overlays for ``UART1`` or ``UART6`` by pressing ``spacebar`` on the keyboard, then select ``Ok``. ``UART4`` is not routed on Vaaman 2, so selecting it will not create a usable header UART.
+5. Select the overlays for ``UART1`` or ``UART6`` by pressing ``spacebar`` on the keyboard, then select ``Ok``. ``UART4`` is not routed on Vaaman2, so selecting it will not create a usable header UART.
 
 .. code-block:: console
 
     ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
     │ Please select overlays:                                                                  │
     │                                                                                          │
-    │  [ ] Enable CAN1 M1 Vaaman 2 v0.1                                                        │
-    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman 2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI0 Vaaman 2 v0.1                                          │
-    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman 2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI1 Vaaman 2 v0.1                                          │
-    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman 2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman 2 v0.1                                     │
-    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman 2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman 2 v0.1                                     │
-    │  [ ] Enable PWM fan Vaaman 2 v0.1                                                        │
-    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable SATA0 on Combo PHY0 Vaaman 2 v0.1                                            │
-    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman 2 v0.1                                     │
-    │  [*] Enable UART1 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
+    │  [ ] Enable CAN1 M1 Vaaman2 v0.1                                                        │
+    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI0 Vaaman2 v0.1                                          │
+    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI1 Vaaman2 v0.1                                          │
+    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman2 v0.1                                     │
+    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman2 v0.1                                     │
+    │  [ ] Enable PWM fan Vaaman2 v0.1                                                        │
+    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable SATA0 on Combo PHY0 Vaaman2 v0.1                                            │
+    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman2 v0.1                                     │
+    │  [*] Enable UART1 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
     │                                                                                          │
     │                                                                                          │
     │                                                                                          │
@@ -174,7 +174,7 @@ SoC GPIO header. The default debug console baud rate is **1500000 bps**.
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-uart-usb-serial-module.webp
     :width: 70%
-    :alt: Vaaman 2 USB-to-UART module connected to the UART2 debug pins
+    :alt: Vaaman2 USB-to-UART module connected to the UART2 debug pins
 
 **UART1 Configuration**
 

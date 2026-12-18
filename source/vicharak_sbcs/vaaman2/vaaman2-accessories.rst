@@ -1,7 +1,7 @@
 .. _vaaman2-accessories:
 
 #########################
- Vaaman 2 Accessories
+ Vaaman2 Accessories
 #########################
  
 ***************************
@@ -15,21 +15,21 @@
        :link-type: doc
        :shadow: md
 
-       Power Delivery (PD) Cable for Vaaman 2
+       Power Delivery (PD) Cable for Vaaman2
 
     .. grid-item-card:: Wi-Fi and Bluetooth Antenna
        :link: vaaman2-accessories/accessory-wifi-antenna
        :link-type: doc
        :shadow: md
 
-       Wi-Fi and Bluetooth Antenna for Vaaman 2
+       Wi-Fi and Bluetooth Antenna for Vaaman2
 ..
     .. grid-item-card:: Heat-Sink
        :link: accessory-heatsink
        :link-type: doc
        :shadow: md
 ..
-       Heat-Sink for Vaaman 2
+       Heat-Sink for Vaaman2
 
 *************************
  Optional Accessories

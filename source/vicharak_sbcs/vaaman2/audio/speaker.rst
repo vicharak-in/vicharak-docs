@@ -25,15 +25,15 @@ User can buy `TR-WS-2014B Ultra-Thin Cavity Speaker <https://techiesms.com/produ
 How to Setup
 ================
 
-Follow these steps to connect and use speakers with the Vaaman 2 board.
+Follow these steps to connect and use speakers with the Vaaman2 board.
 
 1. Connect the Speaker
 --------------------------
 
-Connect your speaker to the Vaaman 2 board:
+Connect your speaker to the Vaaman2 board:
 
-* Speaker positive → Speaker output pin on Vaaman 2
-* Speaker negative → Vaaman 2 GND
+* Speaker positive → Speaker output pin on Vaaman2
+* Speaker negative → Vaaman2 GND
 
 Ensure connections are secure and properly seated.
 
@@ -232,5 +232,5 @@ Notes
 * Use ``plughw`` for automatic format conversion
 * WAV format is recommended for compatibility
 * Ensure speaker is properly powered (if external)
-* Load impedance must match speaker specifications (4 ohm for Vaaman 2)
+* Load impedance must match speaker specifications (4 ohm for Vaaman2)
 * Rated power is 3W per channel

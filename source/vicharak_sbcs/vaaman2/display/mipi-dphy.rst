@@ -4,7 +4,7 @@
 MIPI D-PHY (FPGA)
 #######################
 
-The Efinix Titanium Ti180 FPGA on Vaaman 2 provides four MIPI D-PHY interfaces:
+The Efinix Titanium Ti180 FPGA on Vaaman2 provides four MIPI D-PHY interfaces:
 
 - 2 × MIPI D-PHY RX (4 lanes each)
 - 2 × MIPI D-PHY TX (4 lanes each)
@@ -38,22 +38,22 @@ MIPI D-PHY 2
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-mipi-dphy2-rx.webp
    :width: 90%
-   :alt: Vaaman 2 MIPI D-PHY 2 RX connector pinout
+   :alt: Vaaman2 MIPI D-PHY 2 RX connector pinout
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-mipi-dphy2-tx.webp
    :width: 90%
-   :alt: Vaaman 2 MIPI D-PHY 2 TX connector pinout
+   :alt: Vaaman2 MIPI D-PHY 2 TX connector pinout
 
 MIPI D-PHY 3
 ============
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-mipi-dphy3-rx.webp
    :width: 90%
-   :alt: Vaaman 2 MIPI D-PHY 3 RX connector pinout
+   :alt: Vaaman2 MIPI D-PHY 3 RX connector pinout
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-mipi-dphy3-tx.webp
    :width: 90%
-   :alt: Vaaman 2 MIPI D-PHY 3 TX connector pinout
+   :alt: Vaaman2 MIPI D-PHY 3 TX connector pinout
 
 Connector Details
 =================

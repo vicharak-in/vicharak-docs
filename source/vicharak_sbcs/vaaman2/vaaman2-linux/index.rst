@@ -1,17 +1,17 @@
 #################################
- Vaaman 2 Linux Documentation
+ Vaaman2 Linux Documentation
 #################################
 
 |
 |     This documentation pertains to the specific documentation for
-      Linux on the Vaaman 2 board.
+      Linux on the Vaaman2 board.
 |     It encompasses information about the development, configuration,
-      and usage of the Linux Operating System on Vaaman 2.
+      and usage of the Linux Operating System on Vaaman2.
 
 .. admonition:: Fair warning
    :class: tip
 
-   Linux on Vaaman 2 may cause sudden urges to tweak device trees, 
+   Linux on Vaaman2 may cause sudden urges to tweak device trees, 
    and talk to your board like it's a pet. Don't worry :) that's
    perfectly normal. Coffee is optional; curiosity isn't.
 

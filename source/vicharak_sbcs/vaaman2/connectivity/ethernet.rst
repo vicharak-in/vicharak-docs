@@ -5,7 +5,7 @@ Ethernet
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-ethernet.webp
    :width: 60%
 
-The Vaaman 2 SBC provides a single Gigabit Ethernet interface for wired network
+The Vaaman2 SBC provides a single Gigabit Ethernet interface for wired network
 connectivity using a standard RJ45 connector.
 
 Hardware Details

@@ -4,14 +4,14 @@
 LVDS
 #########
 
-The Efinix Titanium Ti180 FPGA on Vaaman 2 exposes LVDS interfaces through the
+The Efinix Titanium Ti180 FPGA on Vaaman2 exposes LVDS interfaces through the
 on-board ``LVDS0`` and ``LVDS1`` FPC connectors. These interfaces are routed
 directly to the FPGA, not to the RK3588 SoC, so the LVDS signals are configured
 inside the FPGA design.
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-lvds-0.webp
    :width: 100%
-   :alt: Vaaman 2 LVDS connector pinout
+   :alt: Vaaman2 LVDS connector pinout
 
 Features
 ========

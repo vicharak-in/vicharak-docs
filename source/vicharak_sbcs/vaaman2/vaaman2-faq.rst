@@ -45,9 +45,9 @@ How to take logs
         .. note::
             If the device is not booting up, then take the logs from the serial port tool and attach it to the issue.
 
-Does Vaaman 2 have an FPGA?
+Does Vaaman2 have an FPGA?
 -------------------------------
-Yes. Vaaman 2 includes an **Efinix Titanium Ti180 FPGA** in addition to the
+Yes. Vaaman2 includes an **Efinix Titanium Ti180 FPGA** in addition to the
 Rockchip RK3588 SoC. The FPGA provides programmable I/O, LVDS, and MIPI D-PHY
 interfaces, and is connected to the RK3588 through high-speed links. See the
 :doc:`Overview <vaaman2-overview>` for the full feature list.

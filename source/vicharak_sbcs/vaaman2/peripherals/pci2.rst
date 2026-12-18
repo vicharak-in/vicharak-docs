@@ -26,10 +26,10 @@ PCIe 2.0 (Peripheral Component Interconnect Express) is a high speed, serial bus
 
 .. _vaaman2_pcie2_0_implementation:
 
-PCIe 2.0 Implementation on Vaaman 2
+PCIe 2.0 Implementation on Vaaman2
 ---------------------------------------
 
-Vaaman 2 provides support for 2 PCIe 2.0 (x1) Controllers. These controllers are operated by devices known as Combo PHYs. Combo PHYs can provide for multiple protocols like PCIe, SATA or USB3.0 using the same physical pins. Following table explains relation between Combo PHY and protocols supported:
+Vaaman2 provides support for 2 PCIe 2.0 (x1) Controllers. These controllers are operated by devices known as Combo PHYs. Combo PHYs can provide for multiple protocols like PCIe, SATA or USB3.0 using the same physical pins. Following table explains relation between Combo PHY and protocols supported:
 
 .. list-table::
    :widths: 20 30 30 20
@@ -70,11 +70,11 @@ Vaaman 2 provides support for 2 PCIe 2.0 (x1) Controllers. These controllers are
      - ``pcie2x1l1`` **Lane 1**
      - All supported protocols can be used
 
-The PCIe 2.0 Controllers from the Vaaman 2 can be accessed via the 40-pin Flex Cable.
+The PCIe 2.0 Controllers from the Vaaman2 can be accessed via the 40-pin Flex Cable.
 
 FPC Pin-out
 ===============
-The FPC Cable is a 40-pin connector that can be used to connect the Vaaman 2 to daughter extension boards for accessing the PCIe communication protocol. Given below is the pinout of the FPC Connector:
+The FPC Cable is a 40-pin connector that can be used to connect the Vaaman2 to daughter extension boards for accessing the PCIe communication protocol. Given below is the pinout of the FPC Connector:
 
 .. csv-table::
    :header: "Pin#", "Function", "Pin#", "Function", "Pin#", "Function", "Pin#", "Function"
@@ -101,7 +101,7 @@ Some extension boards have been designed for accessing PCIe protocol, these are 
 
 .. warning::
 
-   The ``▼`` symbol can be found near the FPC Connector on the daughter board. This indicates the first pin of the Flex Connector. Make sure to connect this pin to the pin marked as ``1`` on the Vaaman 2 side connector.
+   The ``▼`` symbol can be found near the FPC Connector on the daughter board. This indicates the first pin of the Flex Connector. Make sure to connect this pin to the pin marked as ``1`` on the Vaaman2 side connector.
 
 **FPC Connector**
 
@@ -184,41 +184,41 @@ Verifying Absence of Conflicting Device Tree Overlays
 
 .. note::
 
-   Refer the table under :ref:`PCIe 2.0 Implementation on Vaaman 2 <vaaman2_pcie2_0_implementation>` Section for understanding relation between Combo PHYs and compatible protocols.
+   Refer the table under :ref:`PCIe 2.0 Implementation on Vaaman2 <vaaman2_pcie2_0_implementation>` Section for understanding relation between Combo PHYs and compatible protocols.
 
 .. code-block:: console
 
     ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
     │ Please select overlays:                                                                  │
     │                                                                                          │
-    │  [ ] Enable External Antenna for Bluetooth Vaaman 2 v0.1                                   │
-    │  [ ] Enable CAN1 M1 Vaaman 2 v0.1                                                        │
-    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman 2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI0 Vaaman 2 v0.1                                          │
-    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman 2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI1 Vaaman 2 v0.1                                          │
-    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman 2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman 2 v0.1                                     │
-    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman 2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman 2 v0.1                                     │
-    │  [ ] Enable PWM fan Vaaman 2 v0.1                                                        │
-    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable SATA0 on Combo PHY0 Vaaman 2 v0.1                                            │
-    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman 2 v0.1                                     │
-    │  [ ] Enable UART1 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable External Antenna for WiFi Vaaman 2 v0.1                                      │
+    │  [ ] Enable External Antenna for Bluetooth Vaaman2 v0.1                                   │
+    │  [ ] Enable CAN1 M1 Vaaman2 v0.1                                                        │
+    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI0 Vaaman2 v0.1                                          │
+    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI1 Vaaman2 v0.1                                          │
+    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman2 v0.1                                     │
+    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman2 v0.1                                     │
+    │  [ ] Enable PWM fan Vaaman2 v0.1                                                        │
+    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable SATA0 on Combo PHY0 Vaaman2 v0.1                                            │
+    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman2 v0.1                                     │
+    │  [ ] Enable UART1 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable External Antenna for WiFi Vaaman2 v0.1                                      │
     │                                                                                          │
     │                     <Ok>                         <Cancel>                                │
     │                                                                                          │
@@ -297,7 +297,7 @@ If you have updated the kernel to latest version ``iwlwifi`` and ``iwlmvm`` kern
    vicharak@vicharak:~$ modinfo iwlmvm
    vicharak@vicharak:~$ modinfo iwlwifi
 
-These modules automatically load when a compatible Intel WiFi Card is detected. After ensuring drivers are present, connect the Vaaman 2 to a compatible extension board using an FPC Cable, then insert the WiFi card. Now reboot the board.
+These modules automatically load when a compatible Intel WiFi Card is detected. After ensuring drivers are present, connect the Vaaman2 to a compatible extension board using an FPC Cable, then insert the WiFi card. Now reboot the board.
 
 .. code-block:: console
 
@@ -478,11 +478,11 @@ M-Key PCIe Expansion Board
 ==============================
 **NVMe SSD**
 
-The board has been provided with a M-Key M.2 Connector. This extension board is tested using the E1000 NVMe SSD. Follow these steps to interface a NVMe device with Vaaman 2:
+The board has been provided with a M-Key M.2 Connector. This extension board is tested using the E1000 NVMe SSD. Follow these steps to interface a NVMe device with Vaaman2:
 
 1. Verify proper overlay setting using this :ref:`guide <vaaman2_device_tree_overlays>`
 
-2. Insert the NVMe in the M.2 connector present on the extension board and ``reboot`` Vaaman 2.
+2. Insert the NVMe in the M.2 connector present on the extension board and ``reboot`` Vaaman2.
 
 .. code-block:: console
 

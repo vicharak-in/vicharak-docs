@@ -18,16 +18,16 @@ Board Layout
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-top.webp
    :width: 75%
-   :alt: Vaaman 2 top view
+   :alt: Vaaman2 top view
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-bottom.webp
    :width: 75%
-   :alt: Vaaman 2 bottom view
+   :alt: Vaaman2 bottom view
 
 Features
 ------------
 
-The Vaaman 2 Single Board Computer (SBC) offers a range of hardware features, including:
+The Vaaman2 Single Board Computer (SBC) offers a range of hardware features, including:
 
 .. list-table::
    :widths: 10 50
@@ -115,14 +115,14 @@ Physical Information
 
 .. tip::
 
-    For more information on the Vaaman 2 GPIOs, see :ref:`vaaman2-gpio-description`
+    For more information on the Vaaman2 GPIOs, see :ref:`vaaman2-gpio-description`
 
 |
 
 Purpose of Vaaman2 :
 
 
-Vaaman 2 is designed to cater to a diverse audience, including but not limited to:
+Vaaman2 is designed to cater to a diverse audience, including but not limited to:
 
 **Software Developers:**
     - **Leverage**: Octa-core CPU ( 4x, Arm Cortex A76 ( 2.4 Ghz ) & 4x, Arm Cortex A55 ), multi-OS support
@@ -164,6 +164,6 @@ Vaaman 2 is designed to cater to a diverse audience, including but not limited t
 
 .. seealso::
 
-    :ref:`Getting Started  with Vicharak Vaaman 2 <vaaman2-getting-started>`
+    :ref:`Getting Started  with Vicharak Vaaman2 <vaaman2-getting-started>`
 
     :ref:`Downloads section <vaaman2-downloads>`

@@ -6,9 +6,9 @@ Digital MIC
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-digital-mic.webp
    :width: 90%
-   :alt: Vaaman 2 digital microphone connectors
+   :alt: Vaaman2 digital microphone connectors
 
-Vaaman 2 provides two digital microphone inputs, labeled ``L_MIC`` (left) and
+Vaaman2 provides two digital microphone inputs, labeled ``L_MIC`` (left) and
 ``R_MIC`` (right). The inputs support digital microphone formats such as I2S
 and PDM and are intended for compact MEMS microphone modules.
 
@@ -41,7 +41,7 @@ Hardware Interface
 Connecting a Digital Microphone
 ===============================
 
-1. Power off Vaaman 2 before connecting or removing a microphone.
+1. Power off Vaaman2 before connecting or removing a microphone.
 2. Connect the microphone clock, data, power, and ground lines as required by
    the microphone module. Refer to the connector labeling on the board and your
    microphone datasheet.

@@ -4,14 +4,14 @@ SATA
 
 .. note::
 
-   The Vicharak Vaaman 2 board includes a native SATA 3.0 interface designed
+   The Vicharak Vaaman2 board includes a native SATA 3.0 interface designed
    to connect SATA drives. This page documents how to use the SATA interface
    on the board.
 
 Overview
 ------------
 
-- The SATA interface on the Vicharak Vaaman 2 board is exposed to the host
+- The SATA interface on the Vicharak Vaaman2 board is exposed to the host
   operating system as a standard storage device (e.g., ``/dev/sda`` or
   ``/dev/sdX``).
 - The board provides:
@@ -25,7 +25,7 @@ Overview
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-30-pin-fpc-connector.webp
    :width: 70%
-   :alt: Vaaman 2 SATA 3.0/PCIe 2.0 30-pin FPC connector pinout
+   :alt: Vaaman2 SATA 3.0/PCIe 2.0 30-pin FPC connector pinout
 
 SATA connector and power
 ----------------------------
@@ -75,7 +75,7 @@ with the 12V, 5V, and 3.3V power rails required by a SATA drive.
 .. note::
 
    SATA0 is routed through Combo PHY0, which is configured for SATA by default.
-   If SATA is not detected, enable **Enable SATA0 on Combo PHY0 Vaaman 2 v0.1**
+   If SATA is not detected, enable **Enable SATA0 on Combo PHY0 Vaaman2 v0.1**
    in ``vicharak-config`` and reboot the board.
 
 Getting started
@@ -85,11 +85,11 @@ Getting started
    :width: 50%
    :alt: Vicharak SATA Adapter Board
 
-   Vicharak SATA Adapter Board for Vaaman 2
+   Vicharak SATA Adapter Board for Vaaman2
 
 .. note::
 
-    The SATA adapter board is not hot-pluggable. Connect it while Vaaman 2 is
+    The SATA adapter board is not hot-pluggable. Connect it while Vaaman2 is
     powered off; SATA devices are enumerated only during boot.
 
 .. note::
@@ -103,7 +103,7 @@ Getting started
 - Steps:
 
   1) Connect the SATA drive to the Vicharak SATA adapter board, then connect
-     the adapter to the Vaaman 2 board using the FPC cable as shown in the
+     the adapter to the Vaaman2 board using the FPC cable as shown in the
      image above.
   2) Power on the board and boot into the operating system.
   3) Confirm the OS detects the drive:

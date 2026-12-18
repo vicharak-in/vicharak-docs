@@ -2,7 +2,7 @@
 PCIe 3.0
 ############
 
-The Vicharak-Vaaman 2 board includes a dedicated M.2 expansion slot that supports NVMe solid-state drives using the PCI Express (PCIe) Gen 3 interface with four lanes (x4)
+The Vicharak-Vaaman2 board includes a dedicated M.2 expansion slot that supports NVMe solid-state drives using the PCI Express (PCIe) Gen 3 interface with four lanes (x4)
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-nvme.webp
    :width: 70%

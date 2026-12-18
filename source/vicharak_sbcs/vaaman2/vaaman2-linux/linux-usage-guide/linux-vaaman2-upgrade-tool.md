@@ -45,7 +45,7 @@ git clone https://github.com/vicharak-in/Linux_Upgrade_Tool
 
 ---
 
-### Flash eMMC image in Vaaman 2 
+### Flash eMMC image in Vaaman2 
 
 :::{tip}
 **MaskROM mode** is a special mode that allows the board to be flashed with new firmware.
@@ -55,7 +55,7 @@ To get the board into MaskROM mode, follow the steps below:
 
 1. Connect the board to your computer using a **USB-C** cable.
 
-2. To get Vaaman 2 in MaskRom Mode, Need to press reset button 2-3 times while holding boot button.
+2. To get Vaaman2 in MaskRom Mode, Need to press reset button 2-3 times while holding boot button.
  
  [Watch Video tutorial to get Board in MaskRom
     Mode](https://youtu.be/rW-R1MJhBGA?si=25YRNOFCT8KS9C31)
@@ -112,7 +112,7 @@ For more guidance, Watch Tutorial video on [How To Flash Image in eMMC ?](https:
 :::
 
 
-### Flash RAW image in Vaaman 2
+### Flash RAW image in Vaaman2
 
 1. Check whether device is in MaskRom Mode or not.
 
@@ -141,7 +141,7 @@ sudo ./upgrade_tool wl 0 <Version_vicharak-vaaman2-Kernel_Version_Date-ubuntu_ve
 ``````````````````````````````````````````````````````````````````````````````````````````````
 
 :::{note}
-You can download Vaaman 2 raw and eMMC images from here : https://downloads.vicharak.in/vicharak-vaaman2/
+You can download Vaaman2 raw and eMMC images from here : https://downloads.vicharak.in/vicharak-vaaman2/
 :::
 
 You will see this type of process:
@@ -194,7 +194,7 @@ sudo ./upgrade_tool ef V1.0_vicharak_vaaman2-6.1-04032025-ubuntu-noble-emmc.img
 ```````````````````````````````````````````````````````````````````````````````
 
 :::{warning}
-Firmware Image should be the same image which you have flashed in Vaaman 2 eMMC. 
+Firmware Image should be the same image which you have flashed in Vaaman2 eMMC. 
 :::
 
 ### Data Recovery
@@ -202,7 +202,7 @@ Firmware Image should be the same image which you have flashed in Vaaman 2 eMMC.
 To recover data from your eMMC, you can use the `upgrade_tool rl <offset> <size> output.img` command. This command allows you to read a specific range of sectors from the eMMC and save it as an image file.
 
 1. **Calculate Offset and Size**:
-   Determine the offset and size of the partition you want to recover. The offset is where the partition starts, and the size is the number of sectors in the partition. This is the standard for Vaaman 2:
+   Determine the offset and size of the partition you want to recover. The offset is where the partition starts, and the size is the number of sectors in the partition. This is the standard for Vaaman2:
 
    ```bash
     Device           Start      End  Sectors  Size Type

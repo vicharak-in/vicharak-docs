@@ -1,5 +1,5 @@
 ############################
-Vaaman 2 Vicharak Config
+Vaaman2 Vicharak Config
 ############################
 
 **vicharak-config** also has a systemd service that is use configure system. It has many features like enabling

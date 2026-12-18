@@ -1,18 +1,18 @@
 #######################################
-Screen Sharing on Vaaman 2 via X2Go
+Screen Sharing on Vaaman2 via X2Go
 #######################################
 
-This guide explains how to enable desktop sharing on the Vaaman 2 single‑board computer using X2Go. It covers installation, configuration, and important notes to facilitate screen sharing from the running display (e.g., :0).
+This guide explains how to enable desktop sharing on the Vaaman2 single‑board computer using X2Go. It covers installation, configuration, and important notes to facilitate screen sharing from the running display (e.g., :0).
 
 Overview
 ============
 
-The Vaaman 2 SBC (RK3588‑based) supports X2Go screen sharing, allowing remote users to view or control the console session. 
+The Vaaman2 SBC (RK3588‑based) supports X2Go screen sharing, allowing remote users to view or control the console session. 
 
 Installation
 ================
 
-On the Vaaman 2 (server):
+On the Vaaman2 (server):
 
 .. code-block:: bash
 
@@ -40,7 +40,7 @@ Configuring Desktop Sharing
 
 2. Enter Below things :
 
-   - Host/IP : ``IP`` You can get IP by using ``ip a`` command in Vaaman 2.
+   - Host/IP : ``IP`` You can get IP by using ``ip a`` command in Vaaman2.
 
    - Login : e.g., ``vicharak``
 
@@ -56,4 +56,4 @@ Configuring Desktop Sharing
 Conclusion
 ==============
 
-Using these steps, you can enable effective console desktop sharing on Vaaman 2. 
+Using these steps, you can enable effective console desktop sharing on Vaaman2. 

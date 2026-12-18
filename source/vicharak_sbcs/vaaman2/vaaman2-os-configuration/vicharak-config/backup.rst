@@ -169,11 +169,11 @@ Flashing the backup file to a board
 
          .. tab-item:: Linux
 
-            1) Enter Maskrom Mode in Vaaman 2 using this `video guide <https://www.youtube.com/watch?v=rW-R1MJhBGA>`_.
+            1) Enter Maskrom Mode in Vaaman2 using this `video guide <https://www.youtube.com/watch?v=rW-R1MJhBGA>`_.
 
-            2) Setup the upgrade_tool using this :doc:`Vaaman 2 Linux Upgrade Tool guide <../../vaaman2-linux/linux-usage-guide/linux-vaaman2-upgrade-tool>`. Only follow this guide for downloading and setting up upgrade_tool. Once downloaded, navigate to the directory of upgrade_tool.
+            2) Setup the upgrade_tool using this :doc:`Vaaman2 Linux Upgrade Tool guide <../../vaaman2-linux/linux-usage-guide/linux-vaaman2-upgrade-tool>`. Only follow this guide for downloading and setting up upgrade_tool. Once downloaded, navigate to the directory of upgrade_tool.
 
-            3) Using ``ld`` option of upgrade_tool check whether Vaaman 2 is being detected.
+            3) Using ``ld`` option of upgrade_tool check whether Vaaman2 is being detected.
 
             .. raw:: html
 
@@ -221,7 +221,7 @@ Flashing the backup file to a board
 
          .. tab-item:: Windows
 
-            1) Enter Maskrom Mode in Vaaman 2 using this `video guide <https://www.youtube.com/watch?v=rW-R1MJhBGA>`_.
+            1) Enter Maskrom Mode in Vaaman2 using this `video guide <https://www.youtube.com/watch?v=rW-R1MJhBGA>`_.
 
             2) Install USB Drivers-Assistant and RKDevTool using this :doc:`Windows RKDevTool guide <../../vaaman2-linux/linux-usage-guide/windows-rkdevtool>`. Only follow installation section and return to this document.
 
@@ -255,7 +255,7 @@ Flashing the backup file to a board
                % make -j $(nproc)
                % cp rkdeveloptool /opt/homebrew/bin/
 
-            2) Enter Maskrom Mode in Vaaman 2 using this `video guide <https://www.youtube.com/watch?v=rW-R1MJhBGA>`_.
+            2) Enter Maskrom Mode in Vaaman2 using this `video guide <https://www.youtube.com/watch?v=rW-R1MJhBGA>`_.
 
             3) Use rkdeveloptool command with ``ld`` option to list available devices.
 
@@ -313,9 +313,9 @@ Flashing the backup file to a board
 
          .. tab-item:: Linux
 
-            1) Connect Vaaman 2 to a PC using a USB Cable.
+            1) Connect Vaaman2 to a PC using a USB Cable.
 
-            2) Follow this :ref:`Using Serial Console guide <vaaman2-serial-console>` to serially connect to Vaaman 2.
+            2) Follow this :ref:`Using Serial Console guide <vaaman2-serial-console>` to serially connect to Vaaman2.
 
             3) Reboot the device and quickly press ``Ctrl + c`` to enter the U-Boot console.
 

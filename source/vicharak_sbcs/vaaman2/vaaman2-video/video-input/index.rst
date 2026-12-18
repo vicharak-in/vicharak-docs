@@ -1,8 +1,8 @@
 ==================================
-Vaaman 2 Video Input Interface
+Vaaman2 Video Input Interface
 ==================================
 
-Vaaman 2 supports multiple MIPI interfaces to connect various types of image sensors and cameras.
+Vaaman2 supports multiple MIPI interfaces to connect various types of image sensors and cameras.
 
 .. toctree::
    :maxdepth: 2

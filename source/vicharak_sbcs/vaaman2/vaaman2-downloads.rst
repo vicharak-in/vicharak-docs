@@ -1,6 +1,6 @@
 .. _vaaman2-downloads:
 
-Vaaman 2 Downloads
+Vaaman2 Downloads
 ======================
 
 OS Images
@@ -67,9 +67,9 @@ SoC Documents
     - - Rockchip SoC and BSP Documents
       - `GitHub <https://github.com/vicharak-in/rockchip-docs>`_
 
-Vaaman 2 Pin-outs Guide
+Vaaman2 Pin-outs Guide
 ---------------------------
-.. TODO: Add link for Vaaman 2 3D File and Pinout
+.. TODO: Add link for Vaaman2 3D File and Pinout
 
 **Download Pinouts:** **Coming Soon**
 
@@ -91,17 +91,17 @@ Mechanical Information
 Step File
 -------------
 
-**Vaaman 2 Board 3D File**
+**Vaaman2 Board 3D File**
 
 **Download File:** **Coming Soon**
 
-**Vaaman 2 3D Printed Case Files**
+**Vaaman2 3D Printed Case Files**
 
-- Vaaman 2 Enclosure Installation Guide
+- Vaaman2 Enclosure Installation Guide
 
 .. note::
 
-   The Vaaman 2 enclosure combines a snap-fit design with screws for added stability, allowing secure and easy access to the board's components.
+   The Vaaman2 enclosure combines a snap-fit design with screws for added stability, allowing secure and easy access to the board's components.
 
 - Installation Steps
 

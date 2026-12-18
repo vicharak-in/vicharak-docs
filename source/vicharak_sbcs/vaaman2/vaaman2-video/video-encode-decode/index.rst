@@ -1,5 +1,5 @@
 ==========================================
-Vaaman 2 Video Encoder/Decoder Support
+Vaaman2 Video Encoder/Decoder Support
 ==========================================
 
 .. toctree::

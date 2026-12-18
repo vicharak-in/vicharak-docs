@@ -62,7 +62,7 @@ Open the RKDevTool folder and run the `RKDevTool.exe` file.
 
 ## How to use RKDevTool on Windows
 
-Connect the Vaaman 2 board to the PC using the USB cable. You will see the
+Connect the Vaaman2 board to the PC using the USB cable. You will see the
 `Found One LOADER Device` or `Found One MASKROM Device` message in the RKDevTool window.
 
 :::{image} ../../../../_static/images/windows-rkdevtool-main-window.webp
@@ -71,14 +71,14 @@ Connect the Vaaman 2 board to the PC using the USB cable. You will see the
 
 :::{tip}
 If you don't see the `Found One LOADER Device` or `Found One MASKROM Device`
-message, then you need to put the Vaaman 2 board in the `Loader Mode` or `Maskrom Mode`.
+message, then you need to put the Vaaman2 board in the `Loader Mode` or `Maskrom Mode`.
 
 Refer to the [How to enter Maskrom Mode](https://www.youtube.com/watch?v=rW-R1MJhBGA&ab_channel=Vicharak) for more details.
 :::
 
-## Flash eMMC Image to Vaaman 2 board
+## Flash eMMC Image to Vaaman2 board
 
-Once the Vaaman 2 board is booted into **Maskrom mode**, you can flash the **eMMC image** to the board.
+Once the Vaaman2 board is booted into **Maskrom mode**, you can flash the **eMMC image** to the board.
 
 :::{image} ../../../../_static/images/windows-rkdevtool-upgrade-firmware-not-selected.webp
 :width: 78%
@@ -93,7 +93,7 @@ Once the Vaaman 2 board is booted into **Maskrom mode**, you can flash the **eMM
 **2. Select the `firmware` file from the `firmware` folder.**
 
 :::{tip}
-You can get the latest firmware from the [Vaaman 2 Downloads](#vaaman2-downloads) page.
+You can get the latest firmware from the [Vaaman2 Downloads](#vaaman2-downloads) page.
 :::
 
 **3. Click on the `Upgrade` button to start the flashing process.**
@@ -113,7 +113,7 @@ Please allow a few minutes for the process to finalize.
 If you need for guidance, Watch Tutorial on [How to flash eMMC image using Windows RKDevTool ?](https://www.youtube.com/watch?v=O40fGwKvf_c&t=3s&ab_channel=Vicharak)
 :::
 
-## Flash RAW Image in eMMC to Vaaman 2 Board
+## Flash RAW Image in eMMC to Vaaman2 Board
 
 :::{tip}
 Raw image can be flashed in any type of Multi-Media devices like, SD Card, USB including eMMC as well.
@@ -121,7 +121,7 @@ Flashing guide in SD Card(#
 :::
 
 
-**1. Once the Vaaman 2 board is booted into **Maskrom mode**, you can flash the **RAW image** in eMMC to the board.**
+**1. Once the Vaaman2 board is booted into **Maskrom mode**, you can flash the **RAW image** in eMMC to the board.**
 
 **2. [Downloade Loader](https://downloads.vicharak.in/vicharak-vaaman2/rk3588_spl_loader_v1.14.113.bin)**
 
