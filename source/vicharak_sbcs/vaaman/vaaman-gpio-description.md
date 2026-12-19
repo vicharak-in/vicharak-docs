@@ -113,7 +113,7 @@ or assigned to a GPIO at a time.
 - **Pin 8** and **pin 10** of the CPU are used by `UART2` and are not accessible to the user by default.
 :::
 
-### FGPA Header
+### FPGA Header
 
 | Function  |     GPIO     |             Pin#             |             Pin#             |     GPIO     | Function  |
 | :-------: | :----------: | :--------------------------: | :--------------------------: | :----------: | :-------: |

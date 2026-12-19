@@ -112,7 +112,7 @@ Some examples on how to write good commit messages:
 
 Good:
 ```
-vicharak-docs: Introduce documentation for fgpa write.
+vicharak-docs: Introduce documentation for FPGA write.
 README: Add usage documentation for windows users.
 vicharak-docs: linux: Document different vaaman kernel revisions.
 ```
