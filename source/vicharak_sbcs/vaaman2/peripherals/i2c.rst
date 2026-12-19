@@ -100,33 +100,33 @@ How to use GPIO Pins as I2C Protocol ?
     ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
     │ Please select overlays:                                                                  │
     │                                                                                          │
-    │  [*] Enable I2C2 on 40-Pin GPIO Header Vaaman2 V0.3                                         │
-    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
-    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
-    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
-    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
-    │  [ ] Enable External Antenna for Bluetooth Vaaman2 v0.1                                   │
-    │  [ ] Enable CAN1 M1 Vaaman2 v0.1                                                        │
-    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI0 Vaaman2 v0.1                                          │
-    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI1 Vaaman2 v0.1                                          │
-    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman2 v0.1                                     │
-    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman2 v0.1                                     │
-    │  [ ] Enable PWM fan Vaaman2 v0.1                                                        │
-    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
-    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
-    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
-    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
-    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
-    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
-    │  [ ] Enable SATA0 on Combo PHY0 Vaaman2 v0.1                                            │
-    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman2 v0.1                                     │
-    │  [ ] Enable UART1 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
-    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
-    │  [ ] Enable External Antenna for WiFi Vaaman2 v0.1                                      │
+    │  [*] Enable I2C2 on 40-Pin GPIO Header Vaaman2 v0.3                                         │
+    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman2 v0.3                                  │
+    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman2 v0.3                                  │
+    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman2 v0.3                                  │
+    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman2 v0.3                                  │
+    │  [ ] Enable External Antenna for Bluetooth Vaaman2 v0.3                                   │
+    │  [ ] Enable CAN1 M1 Vaaman2 v0.3                                                        │
+    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman2 v0.3                           │
+    │  [ ] Enable IMX219 camera on CSI0 Vaaman2 v0.3                                          │
+    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman2 v0.3                           │
+    │  [ ] Enable IMX219 camera on CSI1 Vaaman2 v0.3                                          │
+    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman2 v0.3                                    │
+    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman2 v0.3                                     │
+    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman2 v0.3                                    │
+    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman2 v0.3                                     │
+    │  [ ] Enable PWM fan Vaaman2 v0.3                                                        │
+    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman2 v0.3                                  │
+    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman2 v0.3                                  │
+    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman2 v0.3                                  │
+    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman2 v0.3                                 │
+    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman2 v0.3                                 │
+    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman2 v0.3                                 │
+    │  [ ] Enable SATA0 on Combo PHY0 Vaaman2 v0.3                                            │
+    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman2 v0.3                                     │
+    │  [ ] Enable UART1 M1 on 40-Pin GPIO Header Vaaman2 v0.3                                 │
+    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman2 v0.3                                 │
+    │  [ ] Enable External Antenna for WiFi Vaaman2 v0.3                                      │
     │                                                                                          │
     │                     <Ok>                         <Cancel>                                │
     │                                                                                          │

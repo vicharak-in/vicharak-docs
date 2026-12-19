@@ -43,7 +43,7 @@ To use an external antenna through the U.FL connector:
 
 3. Select ``Overlays``, then select ``Manage Overlays``.
 
-4. Select ``Enable External Antenna for Bluetooth Vaaman2 V0.1`` using the
+4. Select ``Enable External Antenna for Bluetooth Vaaman2 v0.3`` using the
    ``Spacebar``, then select ``Ok``.
 
 5. Press ``Esc`` until you exit ``vicharak-config``.

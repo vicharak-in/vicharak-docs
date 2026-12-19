@@ -75,7 +75,7 @@ with the 12V, 5V, and 3.3V power rails required by a SATA drive.
 .. note::
 
    SATA0 is routed through Combo PHY0, which is configured for SATA by default.
-   If SATA is not detected, enable **Enable SATA0 on Combo PHY0 Vaaman2 v0.1**
+   If SATA is not detected, enable **Enable SATA0 on Combo PHY0 Vaaman2 v0.3**
    in ``vicharak-config`` and reboot the board.
 
 Getting started
