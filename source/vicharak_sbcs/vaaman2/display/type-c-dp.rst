@@ -5,7 +5,7 @@ Type-C DP 1.4a
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-type-c.webp
    :width: 80%
 
-Vaaman 2 provides 2x multiplexed Type-C DisplayPort 1.4a interface for high-resolution display output with support for multiple displays and high video bandwidth. The DP connector on RK3588 is used for direct connections to DP-compatible displays, projectors, and USB-C docking stations.
+Vaaman2 provides 2x multiplexed Type-C DisplayPort 1.4a interface for high-resolution display output with support for multiple displays and high video bandwidth. The DP connector on RK3588 is used for direct connections to DP-compatible displays, projectors, and USB-C docking stations.
 
 Getting Started
 -------------------
@@ -13,7 +13,7 @@ Getting Started
 Prerequisites
 `````````````
 - Type-C DisplayPort 1.4a compatible display, or monitor
-- Vaaman 2 with DP connector
+- Vaaman2 with DP connector
 - USB-C cable to your display port(HDMI , VGA , others) in your display
 
 How to use
@@ -104,7 +104,7 @@ Common xrandr Parameters
 
 DP Connector-Split Mode
 ---------------------------
-Vaaman 2 supports **DP connector-split mode**. When enabled, 2 USB-C DisplayPort connector can output split screen(50:50) to two external monitors . This feature behind the scene still uses same video port, so using this users can use more than 4 display screen on vaaman2 , if using all ports you can connect 6 screens. 
+Vaaman2 supports **DP connector-split mode**. When enabled, 2 USB-C DisplayPort connector can output split screen(50:50) to two external monitors . This feature behind the scene still uses same video port, so using this users can use more than 4 display screen on vaaman2 , if using all ports you can connect 6 screens. 
 
 Hardware Requirements
 `````````````````````
@@ -163,42 +163,42 @@ Steps to follow for Configuration
     └──────────────────────────────────────────────────────────────────────────────────────────┘
 
 
-5. Select overlay **Enable DP connector-split mode Vaaman 2 V0.3** by pressing ``spacebar`` on keyboard, then select ``Ok``.
+5. Select overlay **Enable DP connector-split mode Vaaman2 V0.3** by pressing ``spacebar`` on keyboard, then select ``Ok``.
 
 .. code-block:: console
 
     ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
     │ Please select overlays:                                                                  │
     │                                                                                                         │
-    │  [*] Enable DP connector-split mode Vaaman 2 V0.3                                            │
-    │  [ ] Enable External Antenna for Bluetooth Vaaman 2 v0.1                                   │
-    │  [ ] Enable CAN1 M1 Vaaman 2 v0.1                                                        │
-    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman 2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI0 Vaaman 2 v0.1                                          │
-    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman 2 v0.1                           │
-    │  [ ] Enable IMX219 camera on CSI1 Vaaman 2 v0.1                                          │
-    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman 2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman 2 v0.1                                     │
-    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman 2 v0.1                                    │
-    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman 2 v0.1                                     │
-    │  [ ] Enable PWM fan Vaaman 2 v0.1                                                        │
-    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                  │
-    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable SATA0 on Combo PHY0 Vaaman 2 v0.1                                            │
-    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman 2 v0.1                                     │
-    │  [ ] Enable UART1 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman 2 v0.1                                 │
-    │  [ ] Enable External Antenna for WiFi Vaaman 2 v0.1                                      │
+    │  [*] Enable DP connector-split mode Vaaman2 V0.3                                            │
+    │  [ ] Enable External Antenna for Bluetooth Vaaman2 v0.1                                   │
+    │  [ ] Enable CAN1 M1 Vaaman2 v0.1                                                        │
+    │  [ ] Enable IMX219 camera on CSI0 alpha (4-lane) Vaaman2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI0 Vaaman2 v0.1                                          │
+    │  [ ] Enable IMX219 camera on CSI1 alpha (4-lane) Vaaman2 v0.1                           │
+    │  [ ] Enable IMX219 camera on CSI1 Vaaman2 v0.1                                          │
+    │  [ ] Enable I2C2 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C2 M4 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C4 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C5 M0 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C5 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable I2C7 M3 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable OV5647 camera on CSI0 alpha Vaaman2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI0 beta Vaaman2 v0.1                                     │
+    │  [ ] Enable OV5647 camera on CSI1 alpha Vaaman2 v0.1                                    │
+    │  [ ] Enable OV5647 camera on CSI1 beta Vaaman2 v0.1                                     │
+    │  [ ] Enable PWM fan Vaaman2 v0.1                                                        │
+    │  [ ] Enable PWM0 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM1 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM8 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                  │
+    │  [ ] Enable PWM13 M2 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable PWM14 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable PWM15 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable SATA0 on Combo PHY0 Vaaman2 v0.1                                            │
+    │  [ ] Enable SPI4 on 40-Pin GPIO Header Vaaman2 v0.1                                     │
+    │  [ ] Enable UART1 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable UART6 M1 on 40-Pin GPIO Header Vaaman2 v0.1                                 │
+    │  [ ] Enable External Antenna for WiFi Vaaman2 v0.1                                      │
     │                                                                                          │
     │                                                                                          │
     │                                                                                          │

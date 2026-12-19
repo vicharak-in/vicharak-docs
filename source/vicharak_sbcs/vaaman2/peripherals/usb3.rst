@@ -2,7 +2,7 @@
 USB 3.1 Gen 1
 ################
 
-The Vaaman 2 board includes two USB Type-C ports, each supporting USB 3.1 Gen 1 (5 Gbps) and DisplayPort output.
+The Vaaman2 board includes two USB Type-C ports, each supporting USB 3.1 Gen 1 (5 Gbps) and DisplayPort output.
 This guide explains how to use and inspect the Type-C USB 3.1 Gen 1 interfaces on a Linux system.
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-type-c.webp
@@ -74,7 +74,7 @@ Switch to the ``root`` user by running ``su``. The default root password is ``ro
 It shows which mode the USB port is currently operating in.
 
 - If a pen drive is connected to the Type-C0 port, the port acts in ``host`` mode.
-- If Vaaman 2 is connected to a host PC through the Type-C0 port, it acts in ``device`` mode.
+- If Vaaman2 is connected to a host PC through the Type-C0 port, it acts in ``device`` mode.
 
 USB Command Reference
 =========================

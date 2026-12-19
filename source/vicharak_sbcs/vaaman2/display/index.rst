@@ -2,7 +2,7 @@
 Display Interfaces
 ######################
 
-Vaaman 2 supports up to 4 independent displays simultaneously using the RK3588 display subsystem.
+Vaaman2 supports up to 4 independent displays simultaneously using the RK3588 display subsystem.
 
 The RK3588 contains four internal display controllers called Video Ports (VP0, VP1, VP2, VP3). Each Video Port can drive one display output independently. Therefore, a maximum of four independent displays can be active at the same time.
 
@@ -28,10 +28,10 @@ Video Ports Specifications
    * - VP3
      - 2048×1080 @ 60Hz
 
-Available Display Interface Ports on Vaaman 2
+Available Display Interface Ports on Vaaman2
 =================================================
 
-Vaaman 2 exposes multiple physical display interface ports. These connectors are internally mapped to the four Video Ports.
+Vaaman2 exposes multiple physical display interface ports. These connectors are internally mapped to the four Video Ports.
 
 .. note::
 

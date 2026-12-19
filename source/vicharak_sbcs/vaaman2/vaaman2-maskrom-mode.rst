@@ -17,7 +17,7 @@ Buttons and Keys
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-reset-power-key.webp
    :width: 70%
-   :alt: Vaaman 2 RESET and POWERON keys
+   :alt: Vaaman2 RESET and POWERON keys
 
 .. list-table::
    :header-rows: 1
@@ -38,12 +38,12 @@ Buttons and Keys
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-recovery-test-mode-key.webp
    :width: 90%
-   :alt: Location of the TEST_MODE and RECOVERY keys on Vaaman 2
+   :alt: Location of the TEST_MODE and RECOVERY keys on Vaaman2
 
 Entering Maskrom Mode
 =====================
 
-1. Make sure the USB-C cable is connected between Vaaman 2 and the host PC.
+1. Make sure the USB-C cable is connected between Vaaman2 and the host PC.
 2. Power off the board, or keep it powered off.
 3. Press and hold the ``MASKROM_KEY``.
 4. Press and release the ``RESET_KEY`` two or three times while continuing to
@@ -54,7 +54,7 @@ The board now stays in Maskrom mode and waits for the host tool.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-maskrom-key.webp
    :width: 60%
-   :alt: Location of the MASKROM key on Vaaman 2
+   :alt: Location of the MASKROM key on Vaaman2
 
 Verify Maskrom Mode
 -------------------
@@ -77,7 +77,7 @@ the USB-C cable supports data and is connected to the correct host port.
 Flashing and Recovery
 =====================
 
-- Linux: see :doc:`Vaaman 2 Linux Upgrade Tool <vaaman2-linux/linux-usage-guide/linux-vaaman2-upgrade-tool>`.
+- Linux: see :doc:`Vaaman2 Linux Upgrade Tool <vaaman2-linux/linux-usage-guide/linux-vaaman2-upgrade-tool>`.
 - Windows: see :doc:`Windows RKDevTool <vaaman2-linux/linux-usage-guide/windows-rkdevtool>`.
 - SD card and eMMC image flashing: see :doc:`Linux Start Guide <vaaman2-linux/linux-usage-guide/vaaman2-linux-start-guide>` and :doc:`Rockchip Raw Image <vaaman2-linux/linux-usage-guide/rockchip-raw-image>`.
 

@@ -3,22 +3,22 @@
 Getting Started
 ###################
 
-For Vaaman 2, Vicharak has provided all the necessary accessories and
+For Vaaman2, Vicharak has provided all the necessary accessories and
 information to get started with the board. This section will guide you through
 the initial setup process and provide you with the necessary information to get
-started with Vaaman 2.
+started with Vaaman2.
 
 What's in the box?
 ======================
 
-1. **Vaaman 2**
+1. **Vaaman2**
     - Single-board computer optimized for high-performance computing and AI.
     - Powered by Rockchip RK3588 SoC (octa-core CPU: quad-core Cortex-A76 and quad-core Cortex-A55).
     - 8GB/16GB/32GB LPDDR4x RAM, 32GB eMMC storage, 40-pin SoC GPIO header and 40-pin FPGA header.
     - Pre-installed with Ubuntu 22.04 (Jammy).
 
 2. **PD Cable**
-    - Supplies power to Vaaman 2.
+    - Supplies power to Vaaman2.
     - Ensures stable and efficient power delivery via USB-C with Power Delivery technology.
 
 What else do you need?
@@ -44,12 +44,12 @@ What else do you need?
     | The items listed above are not included in the box.
     | You can purchase them from the :ref:`vaaman2-accessories` page.
 
-Vaaman 2 OS Images
+Vaaman2 OS Images
 ======================
 
     :ref:`vaaman2-downloads`
 
-Vaaman 2 OS Credentials
+Vaaman2 OS Credentials
 ===========================
 
 .. note::
@@ -58,48 +58,48 @@ Vaaman 2 OS Credentials
 
 - To Go to into ``root`` user, Type ``su`` terminal and Default Password is ``root``.
 
-Vaaman 2 Button Guide
+Vaaman2 Button Guide
 =========================
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-reset-power-key.webp
     :width: 70%
-    :alt: Vaaman 2 Reset and Power keys
+    :alt: Vaaman2 Reset and Power keys
 
 1. RESET
-    You can reboot Vaaman 2 by pressing the RESET key.
+    You can reboot Vaaman2 by pressing the RESET key.
 
 2. POWERON
-    You can turn on Vaaman 2 with the POWERON key if it is currently off. When the CPU is powered off, the red LED
+    You can turn on Vaaman2 with the POWERON key if it is currently off. When the CPU is powered off, the red LED
     stays on to let you know that the board has a proper power supply ( 20 V ). Press the POWERON key for 1-2 seconds;
     the white LED will turn on and the board will start booting up with the white LED blinking.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-recovery-test-mode-key.webp
     :width: 90%
-    :alt: Vaaman 2 Test mode and Recovery keys
+    :alt: Vaaman2 Test mode and Recovery keys
 
 3. Recovery key
     The Recovery key is mainly for Android OS to help you boot in recovery mode by holding it down when you apply power
-    to Vaaman 2. If you don’t have Android OS installed on your machine then it probably does nothing.
+    to Vaaman2. If you don’t have Android OS installed on your machine then it probably does nothing.
     It also works as the Volume Up key in both Android and Linux systems.
 
 4. Maskrom key
-    The Maskrom key is mainly used to get Vaaman 2 into Maskrom mode.
+    The Maskrom key is mainly used to get Vaaman2 into Maskrom mode.
 
 .. note::
-    | *To get Vaaman 2 in Maskrom mode*, hold the Maskrom key and press the RESET key 2-3 times.
+    | *To get Vaaman2 in Maskrom mode*, hold the Maskrom key and press the RESET key 2-3 times.
     | See :ref:`Maskrom Mode <vaaman2-maskrom-mode>` for the complete procedure and recovery instructions.
 
-Getting Started with Vaaman 2
+Getting Started with Vaaman2
 ================================
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-top.webp
-   :alt: Vaaman 2 Overview
+   :alt: Vaaman2 Overview
 
 Turning the Board On
 --------------------
 
 1. **Connect Power:**
-    - Connect the PD cable to the Vaaman 2 board.
+    - Connect the PD cable to the Vaaman2 board.
     - Plug the PD adapter into a power socket.
 
 2. **Power Source:**
@@ -108,13 +108,13 @@ Turning the Board On
 
     .. danger::
         | **20V PD Power Input only! Do not use a 5V power input.**
-        | Using a 20V PD power input is crucial for the proper functioning of the Vaaman 2.
+        | Using a 20V PD power input is crucial for the proper functioning of the Vaaman2.
         | The board is designed to operate with a 20V PD power supply, and using a 5V power
         | input may lead to instability and potential damage.
 
     .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-20v-dc-input.webp
         :width: 70%
-        :alt: Vaaman 2 Type-C power input (20V DC)
+        :alt: Vaaman2 Type-C power input (20V DC)
 
 3. **Automatic Power On:**
     - Once the power is connected, the board will automatically turn on.
@@ -127,27 +127,27 @@ Turning the Board On
        | **Remove SD-card if inserted**
        | This ensures the board boots from the eMMC storage.
 
-Vaaman 2 is pre-installed with Ubuntu (``Jammy``) on its eMMC storage, so it will boot from the eMMC storage by default.
+Vaaman2 is pre-installed with Ubuntu (``Jammy``) on its eMMC storage, so it will boot from the eMMC storage by default.
 
 Verify the Power LED
 --------------------
 
-- **Red LED**: Indicates that Vaaman 2 is receiving power.
+- **Red LED**: Indicates that Vaaman2 is receiving power.
 - Check the red LED for immediate visual confirmation of a successful power connection.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-power-led.webp
    :width: 60%
-   :alt: Vaaman 2 power LED
+   :alt: Vaaman2 power LED
 
 Verify the Status LED
 ---------------------
 
 - **White LED**: Blinks to indicate the completion of the booting process.
-- Check the white LED to ensure Vaaman 2 has successfully booted and is ready for configuration.
+- Check the white LED to ensure Vaaman2 has successfully booted and is ready for configuration.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-leds.webp
    :width: 60%
-   :alt: Vaaman 2 status LED
+   :alt: Vaaman2 status LED
 
 .. warning::
    | Please ensure you wait for the system to complete its reboot.
@@ -166,29 +166,29 @@ To boot from SD card, please follow below document.
     :doc:`vaaman2-sdcard-boot`
 
 
-How to access your Vaaman 2 board ?
+How to access your Vaaman2 board ?
 =======================================
-There are multiple ways to access your Vaaman 2. You can connect the Vaaman 2
+There are multiple ways to access your Vaaman2. You can connect the Vaaman2
 SBC to a monitor using the **HDMI port**, or you can connect it to your
 computer headless using **SSH** or **serial console**.
 
-For the initial setup process, we recommend connecting the Vaaman 2 to a
+For the initial setup process, we recommend connecting the Vaaman2 to a
 monitor using the **HDMI port**. Once the initial setup is complete, you can
-connect the Vaaman 2 to your computer using the USB-C port.
+connect the Vaaman2 to your computer using the USB-C port.
 
 .. note::
     If you want to access the **serial console**,
     Skip to the :ref:`Serial Console <vaaman2-serial-console>` section.
 
-    If you want to access the **Vaaman 2 using SSH**,
+    If you want to access the **Vaaman2 using SSH**,
     Skip to the :ref:`SSH <vaaman2-ssh>` section.
 
 
 1. Using HDMI port
 ----------------------------
 
-Vaaman 2 is equipped with two **HDMI 2.1 ports**, which allows for easy
-connection to a display. By using an HDMI cable, users can connect Vaaman 2 to
+Vaaman2 is equipped with two **HDMI 2.1 ports**, which allows for easy
+connection to a display. By using an HDMI cable, users can connect Vaaman2 to
 a monitor or TV with an HDMI input.
 
 This enables direct visual access to the graphical user interface (GUI) or
@@ -196,16 +196,16 @@ command-line interface (CLI) on the connected display.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-hdmi-cable-connection.webp
     :width: 70%
-    :alt: Connecting an HDMI cable to Vaaman 2
+    :alt: Connecting an HDMI cable to Vaaman2
 
-Connect the HDMI cable to the Vaaman 2 and the monitor.
-Once the cable is connected, the Vaaman 2 will automatically detect the
+Connect the HDMI cable to the Vaaman2 and the monitor.
+Once the cable is connected, the Vaaman2 will automatically detect the
 monitor and display the output.
 
 .. admonition:: Check out Linux Start Guide
    :class: tip
 
-   Once the Vaaman 2 is connected to the monitor, you can follow the
+   Once the Vaaman2 is connected to the monitor, you can follow the
    :ref:`Linux Start Guide <vaaman2-linux-start-guide>` to complete the initial setup.
 
 .. _vaaman2-serial-console:
@@ -213,7 +213,7 @@ monitor and display the output.
 2. Using Serial Console
 ---------------------------
 
-Vaaman 2 also provides a serial interface, typically in the form of UART
+Vaaman2 also provides a serial interface, typically in the form of UART
 (Universal Asynchronous Receiver-Transmitter) pins.
 
 Users can access the system's console or terminal interface by connecting to
@@ -224,7 +224,7 @@ are not available.
 Preparation
 ```````````
 
-To access Vaaman 2 through the serial interface, you will need the following:
+To access Vaaman2 through the serial interface, you will need the following:
 
 - A computer with a serial terminal application installed
   (such as PuTTY or minicom).
@@ -234,14 +234,14 @@ To access Vaaman 2 through the serial interface, you will need the following:
 
 .. warning::
 
-    When UART (FTDI/PL2303) is connected to Vaaman 2, and Vaaman 2 is poweroff. It requires to disconnect it from Vaaman 2, in order to turn on Vaaman 2 Again.
+    When UART (FTDI/PL2303) is connected to Vaaman2, and Vaaman2 is poweroff. It requires to disconnect it from Vaaman2, in order to turn on Vaaman2 Again.
 
 Hardware Setup
 ``````````````
 
 1. Connect the USB to UART serial cable or adapter to your computer.
 
-2. Connect the serial cable or adapter to Vaaman 2.
+2. Connect the serial cable or adapter to Vaaman2.
 
 .. list-table::
    :widths: 20 40 130
@@ -263,10 +263,10 @@ Hardware Setup
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-uart-usb-serial-module.webp
    :width: 70%
-   :alt: Vaaman 2 USB-to-UART module connected to the UART2 debug pins
+   :alt: Vaaman2 USB-to-UART module connected to the UART2 debug pins
 
 .. note::
-    When accessing Vaaman 2 through the serial interface, it is important to
+    When accessing Vaaman2 through the serial interface, it is important to
     configure the serial parameters correctly. For RK3588-based systems,
     the following parameters are typically used:
 
@@ -320,7 +320,7 @@ Running the Serial Console Program
     
     **2. Reboot the system.**
 
-Vaaman 2 Boot modes
+Vaaman2 Boot modes
 =======================
 .. list-table::
    :widths: 20 40

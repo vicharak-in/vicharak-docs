@@ -2,7 +2,7 @@
 Connectivity
 ################
 
-Vaaman 2 offers a range of connectivity options to ensure seamless integration with various devices and networks. Below is a detailed overview of the available connectivity features:
+Vaaman2 offers a range of connectivity options to ensure seamless integration with various devices and networks. Below is a detailed overview of the available connectivity features:
 
 .. toctree::
    :maxdepth: 1

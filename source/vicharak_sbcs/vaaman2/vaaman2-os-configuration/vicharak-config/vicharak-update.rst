@@ -113,4 +113,4 @@ Run commands below to upgrade kernel.
    sudo apt update
    sudo apt install linux-image-<KERNEL_VERSION>
 
-Currently, **5.10.XXX** and **6.1.75** kernel supported in Vaaman 2 Device.
+Currently, **6.1.75** kernel is supported in Vaaman2 Device.

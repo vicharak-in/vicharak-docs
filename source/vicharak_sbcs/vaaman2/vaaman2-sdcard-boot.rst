@@ -176,7 +176,7 @@ Download the bootable image
 Obtain the bootable image or operating system files for your desired platform.
 
 .. note::
-    | For Vaaman 2, you can download the bootable image from the :ref:`Downloads <vaaman2-downloads>` page.
+    | For Vaaman2, you can download the bootable image from the :ref:`Downloads <vaaman2-downloads>` page.
     | The bootable image is available in the `SD-card` section.
 
 Write the image to the SD-card
@@ -252,7 +252,7 @@ After writing the image to the SD-card, follow these steps to boot from the SD-c
 
 1. Safely eject the **SD-card** from your computer.
 
-2. Insert the **SD-card** into your Vaaman 2 SBC.
+2. Insert the **SD-card** into your Vaaman2 SBC.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-sd-card.webp
    :width: 45%
@@ -261,7 +261,7 @@ After writing the image to the SD-card, follow these steps to boot from the SD-c
 
 3. **Power-on** the device to initiate the boot process from the SD-card.
 
-Connect the PD cable to the Vaaman 2 SBC and the PD adapter to the power socket.
+Connect the PD cable to the Vaaman2 SBC and the PD adapter to the power socket.
 Once the power is connected, the board will automatically turn on.
 
 .. danger::

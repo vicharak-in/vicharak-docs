@@ -8,7 +8,7 @@
    :width: 40%
    :align: center
 
-Vicharak Vaaman 2 comes with a ``20V`` Power Delivery (PD) power adapter. This
+Vicharak Vaaman2 comes with a ``20V`` Power Delivery (PD) power adapter. This
 adapter can be used to power the board.
 
 The adapter comes with a ``1.5m`` long PD cable. The adapter can be used

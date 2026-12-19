@@ -2,9 +2,9 @@
 Linux Development Guide
 ###########################
 
-Welcome to the Vaaman 2 Linux Development Guide, designed especially for those
+Welcome to the Vaaman2 Linux Development Guide, designed especially for those
 new to the world of Single Board Computers! This guide will walk you through
-the fundamental steps of creating the Vaaman 2 Linux Operating System,
+the fundamental steps of creating the Vaaman2 Linux Operating System,
 covering key components like the bootloader, Linux kernel, and rootfs.
 
 U-Boot (Universal Bootloader)

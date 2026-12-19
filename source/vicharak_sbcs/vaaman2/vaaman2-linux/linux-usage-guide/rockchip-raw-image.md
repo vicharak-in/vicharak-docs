@@ -1,6 +1,6 @@
-# Vaaman 2 Image Flashing Guide
+# Vaaman2 Image Flashing Guide
 
-This document provides instructions for flashing OS images to supported storage devices for Vaaman 2.
+This document provides instructions for flashing OS images to supported storage devices for Vaaman2.
 
 ## Supported Boot Devices
 
@@ -50,8 +50,8 @@ mmcblk1     179:0    0  64G  0 disk
 **Note**:
 - **nvme0n1**: Represents an NVMe SSD, use /dev/nvme0n1 for flashing.
 - **sda**: Typically a USB-attached storage device, use /dev/sda for flashing.
-- **mmcblk0**: Represents the eMMC on Vaaman 2 boards, use /dev/mmcblk0 for flashing.
-- **mmcblk1**: Represents the SD card on Vaaman 2 boards, use /dev/mmcblk1 for flashing.
+- **mmcblk0**: Represents the eMMC on Vaaman2 boards, use /dev/mmcblk0 for flashing.
+- **mmcblk1**: Represents the SD card on Vaaman2 boards, use /dev/mmcblk1 for flashing.
 
 :::{warning}
 Always verify the device path (e.g., /dev/nvme0n1, /dev/sda, /dev/mmcblk0, or /dev/mmcblk1) using the lsblk output to avoid overwriting critical data. Ensure the device is not mounted before flashing.
@@ -125,13 +125,13 @@ If `fsck` reports serious errors or can't read the partition, recheck your `dd` 
 
 ## First Boot Behavior
 
-When booting from a newly flashed storage device, Vaaman 2 will perform an initial setup and automatically reboot.
+When booting from a newly flashed storage device, Vaaman2 will perform an initial setup and automatically reboot.
 
 ### Unique PARTUUID Enforcement on First Boot
 
-Vaaman 2 OS images are shipped with the same root filesystem `PARTUUID`. If multiple freshly flashed storage devices are connected, the kernel may mount the rootfs from any one of them, causing conflicts.
+Vaaman2 OS images are shipped with the same root filesystem `PARTUUID`. If multiple freshly flashed storage devices are connected, the kernel may mount the rootfs from any one of them, causing conflicts.
 
-On first boot, Vaaman 2 generates a **unique `PARTUUID`** for the root filesystem to ensure the correct rootfs is mounted after reboot.
+On first boot, Vaaman2 generates a **unique `PARTUUID`** for the root filesystem to ensure the correct rootfs is mounted after reboot.
 
 **Recommendations**:
 

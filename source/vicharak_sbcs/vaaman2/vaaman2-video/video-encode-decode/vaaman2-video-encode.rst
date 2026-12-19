@@ -15,7 +15,7 @@ Video Encoder
 
 .. note::
 
-   The RK3588 based Vaaman 2 board supports hardware encoding with the help of the MPP library. In order to use hardware encoding in Vaaman 2 you will need to install ffmpeg provided at this link. Generic ffmpeg will not provide Rockchip hardware encoding support.
+   The RK3588 based Vaaman2 board supports hardware encoding with the help of the MPP library. In order to use hardware encoding in Vaaman2 you will need to install ffmpeg provided at this link. Generic ffmpeg will not provide Rockchip hardware encoding support.
 
    .. raw:: html
 
@@ -32,13 +32,13 @@ Introduction
 ================
 FFmpeg is a powerful open-source multimedia framework capable of recording, converting, streaming, and processing audio and video files. It supports a vast range of formats and codecs, making it a go-to solution for media handling across platforms.
 
-For the Vaaman 2 Board, FFmpeg is compiled with hardware-accelerated encoding/decoding and RGA filters, leveraging the RK3588 SoC to deliver high-performance processing of high-resolution videos.
+For the Vaaman2 Board, FFmpeg is compiled with hardware-accelerated encoding/decoding and RGA filters, leveraging the RK3588 SoC to deliver high-performance processing of high-resolution videos.
 
 Basic FFmpeg Commands
 =========================
 1. List available encoders
 ------------------------------
-This command lists the available Rockchip MPP-based hardware encoders. On Vaaman 2, H.264, H.265 (HEVC), and MJPEG hardware-accelerated encoders are supported.
+This command lists the available Rockchip MPP-based hardware encoders. On Vaaman2, H.264, H.265 (HEVC), and MJPEG hardware-accelerated encoders are supported.
 
 .. code-block:: console
 
@@ -159,7 +159,7 @@ a. Start a local RTSP server:
    chmod +x mediamtx
    ./mediamtx
 
-b. Stream from Vaaman 2 to the RTSP Server:
+b. Stream from Vaaman2 to the RTSP Server:
 
 .. code-block:: console
 

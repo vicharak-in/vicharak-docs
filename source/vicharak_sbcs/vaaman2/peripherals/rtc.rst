@@ -2,7 +2,7 @@
 RTC
 #######
 
-The Vaaman 2 SBC includes a hardware Real-Time Clock (RTC) based on the **HYM8563** chip.
+The Vaaman2 SBC includes a hardware Real-Time Clock (RTC) based on the **HYM8563** chip.
 This RTC allows the system to keep accurate time even when the main power is turned off and preserves system time across reboots and power cycles.
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-rtc-battery.webp

@@ -50,11 +50,11 @@ sudo apt install u-boot-rk3588-vaaman2
 
 ### First Boot Behavior
 
-When booting from a newly flashed storage device, Vaaman 2 will perform an initial setup (first boot configuration) and then automatically reboot.
+When booting from a newly flashed storage device, Vaaman2 will perform an initial setup (first boot configuration) and then automatically reboot.
 
-**Important:** After the reboot, Vaaman 2 will not automatically boot from the same storage device unless it has been explicitly set as the default. Simply selecting the device once from the boot menu does not persist across reboots.
+**Important:** After the reboot, Vaaman2 will not automatically boot from the same storage device unless it has been explicitly set as the default. Simply selecting the device once from the boot menu does not persist across reboots.
 
-To ensure Vaaman 2 boots from the same storage medium after first boot:
+To ensure Vaaman2 boots from the same storage medium after first boot:
 
 - Either **reselect** the storage device from the boot menu after reboot, or
 - **Set it as the default** before the first boot using **Shift + D** in the boot menu, so it will be used automatically after reboot.

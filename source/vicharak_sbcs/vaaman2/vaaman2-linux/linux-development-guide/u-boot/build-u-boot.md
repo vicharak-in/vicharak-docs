@@ -17,14 +17,14 @@ More information on u-boot can be found on [U-Boot Wikipedia](https://en.wikiped
 
 :::{important}
 
-Vicharak provides vendor-specific U-Boot for the Vaaman 2 board (RK3588), based on
-Rockchip U-Boot with additional features and Vaaman 2 board support.
+Vicharak provides vendor-specific U-Boot for the Vaaman2 board (RK3588), based on
+Rockchip U-Boot with additional features and Vaaman2 board support.
 
 It is generally recommended to use **vendor-specific U-Boot** with Vicharak
 Linux images, because those images follow [Rockchip's boot flow](#vaaman2-rockchip-boot-flow).
 :::
 
-## Build Vicharak Vaaman 2 u-boot from source
+## Build Vicharak Vaaman2 u-boot from source
 
 :::{warning}
 It is recommended to use **Ubuntu 20.04** and Higher or **Debian 11**
@@ -102,9 +102,9 @@ mv rockchip-linux-u-boot-master rockchip-linux-u-boot
 :::
 ::::
 
-### Compiling Vaaman 2 u-boot
+### Compiling Vaaman2 u-boot
 
-There are two methods to compile Vaaman 2 u-boot.
+There are two methods to compile Vaaman2 u-boot.
 
 1. Rockchip u-boot build script
 2. Vicharak u-boot build script
@@ -131,7 +131,7 @@ cd <u-boot-directory>
 git submodule update --init
 ```````````````````````````
 
-Select the Vaaman 2 device profile:
+Select the Vaaman2 device profile:
 
 ```bash
 ./vicharak/build.sh -l
@@ -254,7 +254,7 @@ Read more information on [Rockchip's boot option](http://opensource.rock-chips.c
 :::
 
 Once you have successfully compiled the u-boot, you are ready to flash it on
-your Vaaman 2 board.
+your Vaaman2 board.
 
 ::::{tab-set}
 
@@ -300,7 +300,7 @@ sudo ./upgrade_tool db rk3588_spl_loader_v1.14.113.bin
 
 ```{tip}
 You can use the SPL loader produced by the U-Boot build, or download one from
-[Vicharak Vaaman 2 downloads](https://downloads.vicharak.in/vicharak-vaaman2/rk3588_spl_loader_v1.14.113.bin).
+[Vicharak Vaaman2 downloads](https://downloads.vicharak.in/vicharak-vaaman2/rk3588_spl_loader_v1.14.113.bin).
 ``````````````````````````````````````````````````````````````````````````````````````````````````````````````
 
 ### 3. Flash idbloader.img
@@ -432,7 +432,7 @@ To ensure that U-Boot has been successfully updated, verify the version.
 
 :::{warning}
 Make sure that you have followed the serial console setup in the
-[Vaaman 2 serial console guide](../../linux-usage-guide/vaaman2-linux-start-guide.md#vaaman2-linux-uart-serial-console).
+[Vaaman2 serial console guide](../../linux-usage-guide/vaaman2-linux-start-guide.md#vaaman2-linux-uart-serial-console).
 :::
 
 1. Open your preferred serial console application.
@@ -442,7 +442,7 @@ Make sure that you have followed the serial console setup in the
 :::{admonition} Developer Note
 :class: note
 
-Vaaman 2 U-Boot allows a short delay to enter the U-Boot shell before booting the
+Vaaman2 U-Boot allows a short delay to enter the U-Boot shell before booting the
 kernel. You can also use **Ctrl + C** on the HDMI console when the Vicharak
 logo appears.
 :::

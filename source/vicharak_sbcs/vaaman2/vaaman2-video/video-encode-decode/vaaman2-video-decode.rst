@@ -15,7 +15,7 @@ Video Decoder
                                                                                 
 .. note::                                                                       
  
-   The RK3588-based Vaaman 2 board supports hardware encoding via the MPP library. To use hardware encoding on Vaaman 2, you must install FFmpeg using commands given below. The generic FFmpeg package does not support Rockchip hardware encoding/decoging.
+   The RK3588-based Vaaman2 board supports hardware encoding via the MPP library. To use hardware encoding on Vaaman2, you must install FFmpeg using commands given below. The generic FFmpeg package does not support Rockchip hardware encoding/decoging.
 
    .. raw:: html
 
@@ -32,14 +32,14 @@ Introduction
 ====================================================================================
 FFmpeg is a powerful open-source multimedia framework capable of recording, converting, streaming, and processing audio and video files. It supports a wide range of formats and codecs, making it a go-to solution for media handling across platforms.
                                                                                 
-On the Vaaman 2 Board, FFmpeg is compiled with hardware-accelerated encoding/decoding and RGA filters, leveraging the RK3588 SoC to deliver high-performance processing for high-resolution videos.
+On the Vaaman2 Board, FFmpeg is compiled with hardware-accelerated encoding/decoding and RGA filters, leveraging the RK3588 SoC to deliver high-performance processing for high-resolution videos.
                                                                                 
 Basic FFmpeg Commands
 =========================
 1. List available decoders
 ------------------------------
 
-This command lists all available Rockchip MPP-based hardware decoders. On Vaaman 2, supported decoders include H.263, H.264, H.265 (HEVC), MJPEG, VP8 and VP9. 
+This command lists all available Rockchip MPP-based hardware decoders. On Vaaman2, supported decoders include H.263, H.264, H.265 (HEVC), MJPEG, VP8 and VP9. 
 
 .. note::
 

@@ -7,7 +7,7 @@ development tool for Windows, and [**Linux Upgrade Tool**](#linux-vaaman2-upgrad
 for Linux and mac-OS.
 
 This tool is used to upgrade or flash the firmware on Rockchip SoCs and it is the primary tool
-used for flashing **Vaaman 2 Linux** images to the eMMC, SD-Card, or other storage devices.
+used for flashing **Vaaman2 Linux** images to the eMMC, SD-Card, or other storage devices.
 
 :::{tip}
 Vicharak's rockchip based boards supports **MaskROM mode**, which is a special

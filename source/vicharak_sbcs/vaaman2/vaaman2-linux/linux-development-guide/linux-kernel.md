@@ -2,17 +2,17 @@
 
 # Build Vicharak Kernel from source
 
-Vicharak provides multiple revisions of Linux kernels for the Vaaman 2 board. These
+Vicharak provides multiple revisions of Linux kernels for the Vaaman2 board. These
 revisions incorporate bug fixes, upstream improvements, and specific
-optimizations for Vaaman 2 (RK3588).
+optimizations for Vaaman2 (RK3588).
 
-## Types of kernels available for Vaaman 2
+## Types of kernels available for Vaaman2
 
-Vicharak offers multiple versions of the Linux kernel for the Vaaman 2 board,
+Vicharak offers multiple versions of the Linux kernel for the Vaaman2 board,
 with each version based on a higher iteration of the Linux kernel.
 
 These kernel revisions are based on the sources of Rockchip RK3588 SoC with
-necessary changes and optimizations for Vaaman 2. Take a look at the following
+necessary changes and optimizations for Vaaman2. Take a look at the following
 table for the available kernels.
 
 ```{list-table}
@@ -22,10 +22,6 @@ table for the available kernels.
 * - Kernel version
   - Status
   - Git Link
-
-* - Kernel 5.10
-  - Stable
-  - https://github.com/vicharak-in/rockchip-linux-kernel/tree/master
 
 * - Kernel 6.1
   - Stable (Recommended)
@@ -37,7 +33,7 @@ table for the available kernels.
 ```````````````````````````````````````````````````````````````````````
 
 :::{tip}
-For Xenomai real-time support on Vaaman 2, see the
+For Xenomai real-time support on Vaaman2, see the
 [Xenomai Support](../../vaaman2-other-system/xenomai.rst) guide.
 :::
 
@@ -47,7 +43,7 @@ For Xenomai real-time support on Vaaman 2, see the
 
 To build the Linux kernel successfully, your system needs certain dependencies.
 These tools and libraries are essential for compiling, linking, and generating
-the necessary files to create a functional kernel for your Vaaman 2 board.
+the necessary files to create a functional kernel for your Vaaman2 board.
 
 Ensure that your system has the following dependencies installed...
 
@@ -55,8 +51,8 @@ Ensure that your system has the following dependencies installed...
 It is recommended to use **Ubuntu 20.04** and Higher or **Debian 11**
 and Higher environment for building.
 
-You can build on the Vaaman 2 device itself, so there is no need to transfer
-files from your system to Vaaman 2 via scp.
+You can build on the Vaaman2 device itself, so there is no need to transfer
+files from your system to Vaaman2 via scp.
 :::
 
 ```bash
@@ -95,7 +91,7 @@ git clone https://github.com/vicharak-in/rockchip-linux-kernel -b 6.1 --recursiv
 1. Open the [GitHub page](https://github.com/vicharak-in/rockchip-linux-kernel)
    and click on the `< > Code` button.
 
-2. Select the "Download ZIP" option. Prefer the **6.1** branch for Vaaman 2.
+2. Select the "Download ZIP" option. Prefer the **6.1** branch for Vaaman2.
 
 3. After successful download, unpack the archive using any archiver tool
    (7zip, unzip, etc).
@@ -127,12 +123,12 @@ cd rockchip-linux-kernel
 Before compiling the Linux kernel, it's crucial to set up the Rockchip
 Linux config. This configuration specifies the parameters required for the
 Linux kernel to run on the Rockchip RK3588 SoC, ensuring compatibility with
-your Vaaman 2 board.
+your Vaaman2 board.
 
 :::{tip}
 Instead of configuring and building the kernel manually, use the
 [Vicharak Kernel build script](#vicharaks-kernel-build-script). It picks the
-Vaaman 2 board profile and builds everything for you in just a few commands.
+Vaaman2 board profile and builds everything for you in just a few commands.
 :::
 
 ```bash
@@ -142,7 +138,7 @@ make O=out ARCH=arm64 rockchip_linux_defconfig
 ``````````````````````````````````````````````
 
 :::{note}
-When building **natively on the Vaaman 2 device**, you can skip setting
+When building **natively on the Vaaman2 device**, you can skip setting
 `CROSS_COMPILE`. A native build produces binaries for the board directly,
 so you do not need to copy files over scp.
 :::
@@ -164,11 +160,11 @@ export PATH=<path-to-custom-toolchain>/bin:$PATH
 
 :::
 
-#### Copy Vaaman 2 specific configs to .config
+#### Copy Vaaman2 specific configs to .config
 
-To customize the kernel for Vaaman 2, it's essential to merge Vaaman 2-specific
+To customize the kernel for Vaaman2, it's essential to merge Vaaman2-specific
 configurations into the existing `.config` file. This ensures that the kernel
-is tailored to the hardware specifications of your Vaaman 2 board.
+is tailored to the hardware specifications of your Vaaman2 board.
 
 ```bash
 ./scripts/kconfig/merge_config.sh -m out/.config arch/arm64/configs/rk3588_vaaman2.config
@@ -206,7 +202,7 @@ Vicharak's development environment.
 git submodule update --init
 ```````````````````````````
 
-Select the Vaaman 2 device profile:
+Select the Vaaman2 device profile:
 
 ```bash
 ./vicharak/build.sh lunch
@@ -273,7 +269,7 @@ kernel as needed, allowing you to add or remove specific functionalities
 without recompiling the entire kernel.
 
 This section guides you through the process of compiling and installing
-these modules for your Vaaman 2 board.
+these modules for your Vaaman2 board.
 
 ```bash
 make O=out ARCH=arm64 modules_install INSTALL_MOD_PATH=modules -j$(nproc --all)
@@ -305,7 +301,7 @@ issues.
 ### Back up the current kernel
 
 First back up the kernel with a different name. Check which kernel you are
-using by running the following command on the Vaaman 2 board.
+using by running the following command on the Vaaman2 board.
 
 ```bash
 uname -r
@@ -327,7 +323,7 @@ Replace `6.1.75-vaaman2` with the output of `uname -r` on your board.
 
 <br/>
 
-If you built the kernel on a host PC, copy the artifacts to Vaaman 2 over SSH:
+If you built the kernel on a host PC, copy the artifacts to Vaaman2 over SSH:
 
 ```bash
 scp out/arch/arm64/boot/Image <user>@<device-ip>:~/
@@ -337,13 +333,13 @@ scp out/modules_rk3588_vaaman2.tar.gz <user>@<device-ip>:~/
 ```````````````````````````````````````````````````````````
 
 ```{tip}
-Replace `user` with the appropriate username for Vaaman 2 and
+Replace `user` with the appropriate username for Vaaman2 and
 `device-ip` with the actual IP address of your board.
 
 You can find your username using `whoami` command and, hostname using
 `cat /etc/hostname`
 
-If you built the kernel **on the Vaaman 2 device itself**, skip the `scp`
+If you built the kernel **on the Vaaman2 device itself**, skip the `scp`
 steps and use the paths under `out/` directly when copying into `/boot`.
 ````````````````````````````````````````````````````````````````````````
 

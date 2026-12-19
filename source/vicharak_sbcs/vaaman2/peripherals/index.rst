@@ -3,7 +3,7 @@ Peripherals
 ###############
 
 
-Vaaman 2 supports a wide variety of peripherals to expand its functionality and integrate with additional hardware. Below is an overview of the key peripherals and their respective documentation:
+Vaaman2 supports a wide variety of peripherals to expand its functionality and integrate with additional hardware. Below is an overview of the key peripherals and their respective documentation:
 
 
 .. toctree::

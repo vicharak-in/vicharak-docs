@@ -6,7 +6,7 @@ OS Details
 Version
 ===========
 
-Vaaman 2 Images, available on `Vaaman 2 Image <https://downloads.vicharak.in/vicharak-vaaman2/>`_
+Vaaman2 Images, available on `Vaaman2 Image <https://downloads.vicharak.in/vicharak-vaaman2/>`_
 
 Ubuntu
 ----------
@@ -47,10 +47,10 @@ SSH Service
 
 .. warning::
 
-  Make sure Vaaman 2 and other device should be connected in same network.
+  Make sure Vaaman2 and other device should be connected in same network.
 
 
-User can get access Vaaman 2 using below command :
+User can get access Vaaman2 using below command :
 
 .. code::
 

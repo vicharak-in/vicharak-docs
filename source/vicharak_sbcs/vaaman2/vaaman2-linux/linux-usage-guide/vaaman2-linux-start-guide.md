@@ -2,7 +2,7 @@
 
 # Vicharak Linux Start Guide
 
-Vicharak provides multiple Linux distributions for Vaaman 2 SBC such as Debian, Ubuntu, etc. This guide will help you get started with Vicharak Linux systems.
+Vicharak provides multiple Linux distributions for Vaaman2 SBC such as Debian, Ubuntu, etc. This guide will help you get started with Vicharak Linux systems.
 
 ## System Management
 
@@ -45,17 +45,17 @@ Vicharak provides multiple Linux distributions for Vaaman 2 SBC such as Debian, 
 
 ### UART Serial Console
 
-> **Note:** Windows users refer to [Getting Started with Vaaman 2 **UART Serial Console**](../../vaaman2-getting-started.rst#using-serial-console).
+> **Note:** Windows users refer to [Getting Started with Vaaman2 **UART Serial Console**](../../vaaman2-getting-started.rst#using-serial-console).
 
 #### Preparation
 
-- To access Vaaman 2 SBC through the serial interface, a USB to UART serial cable or adapter is required.
+- To access Vaaman2 SBC through the serial interface, a USB to UART serial cable or adapter is required.
 - [Get Arduino compatible FTDI from here](https://amzn.eu/d/hctdJnp).
 
 #### Hardware Setup
 
 1. Connect the USB to UART serial cable or adapter to your computer.
-2. Connect the serial cable or adapter to the Vaaman 2 SBC.
+2. Connect the serial cable or adapter to the Vaaman2 SBC.
 
 | **Serial FTDI Pin** | **Header GPIO Pin**    | **Schematic Name** |
 |---------------------|------------------------|--------------------|
@@ -65,7 +65,7 @@ Vicharak provides multiple Linux distributions for Vaaman 2 SBC such as Debian, 
 
 :::{image} ../../../../_static/images/rk3588-vaaman2/vaaman2-uart-usb-serial-module.webp
 :width: 70%
-:alt: Vaaman 2 USB-to-UART module connected to the UART2 debug pins
+:alt: Vaaman2 USB-to-UART module connected to the UART2 debug pins
 :::
 
 (vaaman2-minicom-guide)=
@@ -271,7 +271,7 @@ Press CTRL-A Z for help on special keys
 ## SSH Tutorial
 
 :::{admonition} Windows users refer to
-Getting Started with Vaaman 2 [**Using SSH**](../../vaaman2-getting-started.rst#using-ssh)
+Getting Started with Vaaman2 [**Using SSH**](../../vaaman2-getting-started.rst#using-ssh)
 :::
 
 ### SSH Client installation
@@ -342,7 +342,7 @@ sudo systemctl start avahi-daemon
 sudo systemctl status avahi-daemon
 ``````````````````````````````````
 
-**Access Vaaman 2 SBC through SSH**
+**Access Vaaman2 SBC through SSH**
 
 **you can use either of the following commands:**
 
@@ -353,8 +353,8 @@ ssh username@ip_address
 ```````````````````````
 
 :::{tip}
-Replace **"username"** with the appropriate username for Vaaman 2 and **"ip_address"** with the
-actual IP address assigned to Vaaman 2 on the network.
+Replace **"username"** with the appropriate username for Vaaman2 and **"ip_address"** with the
+actual IP address assigned to Vaaman2 on the network.
 :::
 
 > SSH using the PC name (hostname)
@@ -364,8 +364,8 @@ ssh username@pc-name.local
 ``````````````````````````
 
 :::{tip}
-Replace **"username"** with the appropriate username for Vaaman 2 and **"pc-name"** with the
-actual PC name assigned to Vaaman 2 on the network.
+Replace **"username"** with the appropriate username for Vaaman2 and **"pc-name"** with the
+actual PC name assigned to Vaaman2 on the network.
 :::
 
 :::{seealso}

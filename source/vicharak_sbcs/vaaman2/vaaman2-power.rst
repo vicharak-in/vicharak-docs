@@ -4,7 +4,7 @@
 Power
 #####################
 
-The Vaaman 2 board is powered from a **20 V USB-C Power Delivery (PD)** supply.
+The Vaaman2 board is powered from a **20 V USB-C Power Delivery (PD)** supply.
 The board does not support 5 V input, so always use a 20 V PD adapter that can
 deliver enough current for the board and its peripherals.
 
@@ -19,7 +19,7 @@ recommends a **20 V / 5 A (100 W)** PD adapter.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-20v-dc-input.webp
    :width: 70%
-   :alt: Vaaman 2 USB-C PD 20 V power input
+   :alt: Vaaman2 USB-C PD 20 V power input
 
 .. danger::
 
@@ -37,7 +37,7 @@ polarity.
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-20v-alt-input.webp
    :width: 80%
-   :alt: Vaaman 2 alternative 20V_IN power header
+   :alt: Vaaman2 alternative 20V_IN power header
 
 .. warning::
 
@@ -52,7 +52,7 @@ The board provides two regulated output connectors for accessories:
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-12v-5v-out.webp
    :width: 80%
-   :alt: Vaaman 2 12V_OUT and 5V_OUT connectors
+   :alt: Vaaman2 12V_OUT and 5V_OUT connectors
 
 .. list-table::
    :header-rows: 1
@@ -80,7 +80,7 @@ Power LEDs
 
 .. image:: ../../_static/images/rk3588-vaaman2/vaaman2-power-led-detail.webp
    :width: 45%
-   :alt: Vaaman 2 power LED detail
+   :alt: Vaaman2 power LED detail
 
 For the complete boot and LED sequence, see :ref:`vaaman2-getting-started`.
 

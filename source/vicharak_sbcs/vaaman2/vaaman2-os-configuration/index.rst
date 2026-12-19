@@ -1,5 +1,5 @@
 #############################
-Vaaman 2 OS Configuration
+Vaaman2 OS Configuration
 #############################
 
 .. toctree::

@@ -4,7 +4,7 @@
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-audio-jack.webp
    :width: 80%
 
-The 3.5 mm audio jack on the Vaaman 2 board provides analog stereo output and a microphone input. It is routed through the onboard ES8388 audio codec and supports headset/jack detection.
+The 3.5 mm audio jack on the Vaaman2 board provides analog stereo output and a microphone input. It is routed through the onboard ES8388 audio codec and supports headset/jack detection.
 
 Key Features
 ----------------
@@ -34,7 +34,7 @@ Verification and Testing
    aplay -l
 
 
-On Vaaman 2, the audio devices are listed as follows:
+On Vaaman2, the audio devices are listed as follows:
 
 .. code-block:: bash
 

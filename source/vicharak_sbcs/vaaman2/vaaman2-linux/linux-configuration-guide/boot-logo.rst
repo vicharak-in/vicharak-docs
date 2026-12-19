@@ -1,7 +1,7 @@
 Change Boot Logo on Ubuntu
 ==============================
 
-The ``boot`` partition of the file system, includes ``logo.bmp`` and ``logo_kernel.bmp``,  which appear on screen while booting Vaaman 2. Here are the instructions to change them:
+The ``boot`` partition of the file system, includes ``logo.bmp`` and ``logo_kernel.bmp``,  which appear on screen while booting Vaaman2. Here are the instructions to change them:
 
 Preparing the logo
 ----------------------

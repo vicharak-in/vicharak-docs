@@ -4,9 +4,9 @@ orphan: true
 
 (vaaman2-gpio-description)=
 
-# Vaaman 2 GPIO Description
+# Vaaman2 GPIO Description
 
-The Vicharak Vaaman 2 board features two 40-pin GPIO (General-Purpose
+The Vicharak Vaaman2 board features two 40-pin GPIO (General-Purpose
 Input/Output) headers:
 
 - A **40-pin RK3588 SoC GPIO header**
@@ -32,7 +32,7 @@ design and used in your project and applications.
 ## GPIO Voltage Level
 
 RK3588 SoC GPIOs use multiple voltage levels. The table below shows the voltage
-levels of the Vaaman 2 GPIOs.
+levels of the Vaaman2 GPIOs.
 
 :::{list-table}
 :widths: 40 40
@@ -56,9 +56,9 @@ levels of the Vaaman 2 GPIOs.
 
 :::
 
-## Available GPIOs on Vaaman 2
+## Available GPIOs on Vaaman2
 
-The Vaaman 2 board provides two 40-pin headers, giving access to
+The Vaaman2 board provides two 40-pin headers, giving access to
 **40 processor GPIO header pins** and **40 FPGA header pins**. The tables below
 show the pinout of both headers.
 
@@ -69,12 +69,12 @@ or assigned to a GPIO at a time.
 
 (vaaman2-gpios-header)=
 
-### Vaaman 2 GPIOs Header
+### Vaaman2 GPIOs Header
 
 #### RK3588 SoC GPIO Header
 
 ```{image} /_static/images/rk3588-vaaman2/vaaman2-soc-gpio-header.webp
-:alt: Vaaman 2 RK3588 40-pin GPIO header
+:alt: Vaaman2 RK3588 40-pin GPIO header
 :width: 90%
 ```
 
@@ -132,7 +132,7 @@ or assigned to a GPIO at a time.
 #### FPGA GPIO Header
 
 ```{image} /_static/images/rk3588-vaaman2/vaaman2-fpga-header.webp
-:alt: Vaaman 2 40-pin FPGA GPIO header
+:alt: Vaaman2 40-pin FPGA GPIO header
 :width: 90%
 ```
 

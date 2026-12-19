@@ -2,23 +2,23 @@
 
 GPIO stands for General Purpose Input/Output. It refers to configurable digital pins on microcontrollers or embedded systems that can act as either inputs or outputs, allowing them to read signals (like button presses) or control devices (like LEDs). They serve as the basic interface for interacting with external hardware.
 
-Vaaman 2 exposes two 40-pin GPIO headers:
+Vaaman2 exposes two 40-pin GPIO headers:
 
 - **RK3588 SoC GPIO header** — 40-pin, 2.54 mm pitch, with processor GPIOs, UART, I2C, SPI, PWM, and SARADC pins.
 - **FPGA GPIO header** — 40-pin, 2.54 mm pitch, with Efinix Titanium Ti180 FPGA I/Os, PMOD-compatible pins, and JTAG signals.
 
 ```{image} /_static/images/rk3588-vaaman2/vaaman2-soc-gpio-header.webp
-:alt: Vaaman 2 RK3588 40-pin GPIO header
+:alt: Vaaman2 RK3588 40-pin GPIO header
 :width: 90%
 ```
 
 ```{image} /_static/images/rk3588-vaaman2/vaaman2-fpga-header.webp
-:alt: Vaaman 2 40-pin FPGA GPIO header
+:alt: Vaaman2 40-pin FPGA GPIO header
 :width: 90%
 ```
 
 :::{note}
-You can find the complete pin mapping and [GPIO Number Translation](../vaaman2-gpio-description.md#vaaman2-gpio-transaction) in the [Vaaman 2 GPIO Description](../vaaman2-gpio-description.md).
+You can find the complete pin mapping and [GPIO Number Translation](../vaaman2-gpio-description.md#vaaman2-gpio-transaction) in the [Vaaman2 GPIO Description](../vaaman2-gpio-description.md).
 :::
 
 Before configuring GPIOs, you need to know some basics:
@@ -30,10 +30,10 @@ Let's take one ``GPIO2_B6`` Pin,
 |  8     | GPIO2_B6 |     78        |
 
 - What is GPIO Pin ?
-  It is a pin located on the SoC GPIO header of Vaaman 2. Vaaman 2 has 40 pins on the SoC GPIO header.
+  It is a pin located on the SoC GPIO header of Vaaman2. Vaaman2 has 40 pins on the SoC GPIO header.
 
 - What is GPIO Number ?
-  You can get GPIO Number from Vaaman 2 GPIOs Header Table.
+  You can get GPIO Number from Vaaman2 GPIOs Header Table.
 
 - What is GPIO Chip Num ?
   In ``GPIO2_B6``, 2 means GPIO Chip Number.
@@ -121,7 +121,7 @@ sudo apt gpiod
 
 Below Program will configure GPIO Header Pin 8 (GPIO_NUM 78) using gpiod library.
 
-Make sure, you have installed ``libgpiod-dev`` in Vaaman 2.
+Make sure, you have installed ``libgpiod-dev`` in Vaaman2.
 
 :::{code}
 

@@ -14,10 +14,10 @@ Docker Setup
         sudo apt upgrade
 
 
-Setting Up Docker on Vaaman 2
+Setting Up Docker on Vaaman2
 =================================
 
-Docker is a containerization platform that allows you to run applications in isolated environments. Follow the steps below to install and configure Docker on your Vaaman 2 device.
+Docker is a containerization platform that allows you to run applications in isolated environments. Follow the steps below to install and configure Docker on your Vaaman2 device.
 
 Installing Docker
 ---------------------

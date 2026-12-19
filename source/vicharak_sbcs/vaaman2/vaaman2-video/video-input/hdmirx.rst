@@ -6,11 +6,11 @@ HDMI RX
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-hdmi.webp
    :width: 74%
 
-The HDMI RX (Receiver) port on Vaaman 2 allows you to capture video input from HDMI sources. This documentation covers how to set up and receive video data using two Vaaman 2 boards and the V4L2 (Video4Linux2) tool.
+The HDMI RX (Receiver) port on Vaaman2 allows you to capture video input from HDMI sources. This documentation covers how to set up and receive video data using two Vaaman2 boards and the V4L2 (Video4Linux2) tool.
 
 .. note::
 
-   Instead of using another Vaaman 2 board as a video source, you can use any other source. This page shows how to connect two Vaaman 2 boards.
+   Instead of using another Vaaman2 board as a video source, you can use any other source. This page shows how to connect two Vaaman2 boards.
 
 
 Getting Started
@@ -19,7 +19,7 @@ Getting Started
 Prerequisites
 ~~~~~~~~~~~~~~~~~
 
-- 2x Vaaman 2 boards (one as TX/transmitter and one as RX/receiver)
+- 2x Vaaman2 boards (one as TX/transmitter and one as RX/receiver)
 - 2x HDMI cables 
 - Mini-HDMI to HDMI converter
 
@@ -28,7 +28,7 @@ Hardware Setup
 
 **Connect the Boards**
 
-1. Connect the HDMI TX output from the first Vaaman 2 board (TX board) to **Mini-HDMI to HDMI converter** then connect HDMI RX input of the second Vaaman 2 board (RX board) to it.
+1. Connect the HDMI TX output from the first Vaaman2 board (TX board) to **Mini-HDMI to HDMI converter** then connect HDMI RX input of the second Vaaman2 board (RX board) to it.
 2. Power on both boards
 3. Ensure both boards are running and have network connectivity
 
@@ -36,7 +36,7 @@ Hardware Setup
 
 **Verify HDMI RX Detection**
 
-1. SSH into the RX Vaaman 2 board:
+1. SSH into the RX Vaaman2 board:
 
 .. code-block:: bash
 
@@ -77,7 +77,7 @@ Receiving Video Data with V4L2
 Using qv4l2(GUI Tool)
 ~~~~~~~~~~~~~~~~~~~~~~~~~
 
-**Step 1: Install the GUI tool (qv4l2) on RX Vaaman 2**
+**Step 1: Install the GUI tool (qv4l2) on RX Vaaman2**
 
 .. code-block:: bash
 
@@ -205,7 +205,7 @@ Troubleshooting
 - Confirm the TX board is sending video data
 - Check HDMI cable connectivity
 - Try resetting both boards and reconnecting
-- Verify the HDMI source resolution is supported by Vaaman 2
+- Verify the HDMI source resolution is supported by Vaaman2
 
 **Cannot capture video or corrupted data**
 

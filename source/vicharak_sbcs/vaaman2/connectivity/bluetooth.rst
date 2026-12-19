@@ -6,7 +6,7 @@ Bluetooth
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-wifi-bt.webp
    :width: 80%
 
-The Vaaman 2 SBC includes Bluetooth 5.4 provided by the **AMPAK AP6276S**
+The Vaaman2 SBC includes Bluetooth 5.4 provided by the **AMPAK AP6276S**
 module, based on the **Synaptics SYN43756** chipset. Bluetooth is used for
 connecting wireless peripherals such as keyboards, mice, audio devices, and
 sensors.

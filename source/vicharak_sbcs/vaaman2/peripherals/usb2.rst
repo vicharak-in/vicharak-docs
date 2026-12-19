@@ -5,7 +5,7 @@ USB 2.0
 
 .. _vaaman2_usb_usage_linux:
 
-Vaaman 2 has two USB **2.0 port** ( **480 Mbps** ). This guide explains how to use and inspect USB 2.0 interfaces on a Linux system.
+Vaaman2 has two USB **2.0 port** ( **480 Mbps** ). This guide explains how to use and inspect USB 2.0 interfaces on a Linux system.
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-usb2.webp
    :width: 74%

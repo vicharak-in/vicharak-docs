@@ -2,18 +2,18 @@
 HDMI TX &  RX
 --------------
 
-HDMI 2.1 TX & RX Port on Vaaman 2 Vicharak Board
+HDMI 2.1 TX & RX Port on Vaaman2 Vicharak Board
 ==================================================
 
 .. image:: /_static/images/rk3588-vaaman2/vaaman2-hdmi.webp
    :width: 74%
 
-The Vaaman 2 board provides HDMI 2.1 TX ports for connecting external displays such as monitors, TVs, or projectors. And also provides HDMI 2.1 RX port for receiving HDMI signals from other vaaman2's or other devices.
+The Vaaman2 board provides HDMI 2.1 TX ports for connecting external displays such as monitors, TVs, or projectors. And also provides HDMI 2.1 RX port for receiving HDMI signals from other vaaman2's or other devices.
 
 Hardware Connection
 -----------------------
 
-- The Vaaman 2 board provides:
+- The Vaaman2 board provides:
 
   - 2 × HDMI TX ports (HDMI TX0 and HDMI TX1), supporting up to 8K@60fps
   - 1 × HDMI RX port, supporting up to 4K@60fps with HDCP 2.3
