@@ -83,9 +83,9 @@ Step File
 
 `Download File </_static/files/AXON_LITE_3D_file_V0.2.step.7z>`_
 
-**Axon Lite Board 3D Enclouser File**
+**Axon Lite Board 3D Enclosure File**
 
-`Download File 3D Enclouser </_static/files/AXON_LITE_3D_CASE.zip>`_
+`Download File 3D Enclosure </_static/files/AXON_LITE_3D_CASE.zip>`_
 
 .. note::
 
