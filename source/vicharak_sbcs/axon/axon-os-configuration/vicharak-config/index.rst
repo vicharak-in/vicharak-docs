@@ -48,5 +48,6 @@ Vicharak Config TUI
    :caption: Available Feature
 
    Board Backup <backup>
+   Hotspot Manager <hotspot-manager>
    USB Tethering <usb-tethering>
    vicharak-update <vicharak-update>
