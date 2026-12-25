@@ -1,19 +1,24 @@
-.. _axon-mini-linux-development:
-
 #############################
 Linux Development Guide
 #############################
 
-.. TODO: Add Axon Mini Linux development documentation
+Welcome to the Axon Mini Linux Development Guide. This guide covers the
+bootloader and the Linux kernel for Axon Mini (QCS6490).
 
-Development resources and guides for Axon Mini.
+U-Boot (Universal Bootloader)
+-----------------------------
+U-Boot initializes the hardware and loads the Linux kernel. On Axon Mini it
+is stored as `u-boot.mbn` on the `uefi_a` partition.
+
+Linux Kernel
+------------
+The Linux kernel is the core of the operating system. Here you can build,
+customize, and install a kernel tailored for Axon Mini.
 
 .. toctree::
-   :glob:
-   :maxdepth: 2
+   :caption: Development Guide
+   :maxdepth: 3
    :titlesonly:
 
-For development help:
-
-- Visit `Vicharak Community <https://discuss.vicharak.in>`_
-- Check external development documentation
+   u-boot/index
+   Linux Kernel <linux-kernel>

@@ -16,10 +16,19 @@ config
 cpp
 customizable
 defconfig
+deb
+dtbo
+initrd
+menuconfig
+mrproper
+ncurses
+olddefconfig
+savedefconfig
+systemd
+vmlinuz
 dev
 devel
 dtb
-dtbo
 dtbs
 dts
 eDP
@@ -27,6 +36,8 @@ eMMC
 efinity
 efinix
 extlinux
+fastboot
+firehose
 fpga
 gtk
 hantro
@@ -38,6 +49,7 @@ libudev
 libusb
 linux
 manjaro
+mbn
 maskrom
 mbps
 minicom
@@ -45,6 +57,7 @@ modeset
 nproc
 panfrost
 pid
+qdl
 pre
 realtek
 rk
@@ -53,6 +66,7 @@ rockusb
 rootfs
 sdcard
 spi
+submenu
 struct
 submodule
 sudo
@@ -60,6 +74,7 @@ toolchain
 trion
 txt
 uboot
+uefi
 ums
 updateimg
 userdata
