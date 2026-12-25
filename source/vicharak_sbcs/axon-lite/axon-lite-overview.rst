@@ -87,6 +87,8 @@ Thermal & Operating Environment
      - 0 °C to 80 °C (ambient)
    * - SoC Maximum Junction Temperature
      - < 125 °C (absolute maximum)
+   * - Sensing Temperature Range
+     - -40 °C to 125 °C
    * - SBC Operating Ambient Temperature
      - 0 °C to 50 °C (up to 60 °C with active cooling)
    * - Ideal Environment Temperature
