@@ -20,9 +20,9 @@ The build produces:
   - Status
   - Git Link
 
-* - Kernel 7.1
+* - Kernel 7.1-rc4
   - Stable (Recommended)
-  - https://github.com/vicharak-in/vicharak-qualcomm-kernel/tree/vicharak-linux-7.1.y
+  - https://github.com/vicharak-in/qualcomm-linux-kernel/tree/7.1-rc4-vicharak
 ```
 
 ## 1. Install the build tools (once)
@@ -50,11 +50,11 @@ it automatically, so nothing needs exporting.
 ## 2. Get the kernel source
 
 Download the kernel source from
-[Vicharak's GitHub](https://github.com/vicharak-in/vicharak-qualcomm-kernel).
+[Vicharak's GitHub](https://github.com/vicharak-in/qualcomm-linux-kernel).
 
 ```bash
-git clone --recurse-submodules -b vicharak-linux-7.1.y \
-    https://github.com/vicharak-in/vicharak-qualcomm-kernel.git axon-mini-kernel
+git clone --recurse-submodules -b 7.1-rc4-vicharak \
+    https://github.com/vicharak-in/qualcomm-linux-kernel.git axon-mini-kernel
 cd axon-mini-kernel
 ```
 
