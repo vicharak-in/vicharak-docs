@@ -22,16 +22,16 @@ devices like sensors, displays, and memory devices. Typically, SPI involves dedi
 Slave In), MISO (Master In Slave Out), SCLK (Serial Clock), and SS (Slave Select).
 In Axon Mini, general-purpose I/O (GPIO) pins can be repurposed to function as SPI pins.
 
-Axon Mini provides a total of **4** SPI interfaces on the **40-pin GPIO Header**.
+Axon Mini provides a total of **5** SPI interfaces on the **40-pin GPIO Header**.
 
-- **40-pin GPIO Header:** ``SPI8``, ``SPI9``, ``SPI12``, ``SPI14``
+- **40-pin GPIO Header:** ``SPI8``, ``SPI9``, ``SPI10``, ``SPI12``, ``SPI14``
 
 .. tip::
     For pinouts, see the :ref:`40-pin GPIO Header <40-pin-gpio-header>`.
 
 
-Make Simple spidev1.0 device
-----------------------------
+Make Simple SPI device
+----------------------
 
 How to use GPIO Pins as SPI Protocol ?
 ======================================
@@ -83,7 +83,22 @@ How to use GPIO Pins as SPI Protocol ?
 
 
 
-5. Select overlays ``( SPI1 )`` by pressing ``spacebar`` on keyboard, then select ``Ok``.
+5. Select overlays ``( SPI8 / SPI9 / SPI10 / SPI12 / SPI14 )`` by pressing ``spacebar`` on keyboard, then select ``Ok``.
+
+.. code-block:: console
+
+    ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
+    │ Please select overlays:                                                                  │
+    │                                                                                          │
+    │  [ ] Enable SPI10 on 40 Pin GPIO Header Axon-mini                                        │
+    │  [ ] Enable SPI12 on 40 Pin GPIO Header Axon-mini                                        │
+    │  [ ] Enable SPI14 on 40 Pin GPIO Header Axon-mini                                        │
+    │  [*] Enable SPI8 on 40 Pin GPIO Header Axon-mini                                         │
+    │  [ ] Enable SPI9 on 40 Pin GPIO Header Axon-mini                                         │
+    │                                                                                          │
+    │                     <Ok>                         <Cancel>                                │
+    │                                                                                          │
+    └──────────────────────────────────────────────────────────────────────────────────────────┘
 
 6. To return back to terminal, press the ``Esc`` key until you exit from it.
 
@@ -97,6 +112,6 @@ Check generated Device
 
 .. code::
 
-        ls -l /dev/spidev*
+        ls /sys/class/spi_master/
 
-You will find ``/dev/spidev1.0`` device is created in ``/dev`` directory.
+The enabled SPI controllers appear under ``/sys/class/spi_master/``.

@@ -84,7 +84,25 @@ How to use GPIO Pins as UART Protocol ?
 
 
 
-5. Select overlays as per your requirement ``( UART1 / UART4 / UART6 )`` by pressing ``spacebar`` on keyboard, then select ``Ok``.
+5. Select overlays as per your requirement ``( UART6 / UART8 / UART9 / UART10 / UART11 / UART12 / UART14 / UART15 )`` by pressing ``spacebar`` on keyboard, then select ``Ok``.
+
+.. code-block:: console
+
+    ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
+    │ Please select overlays:                                                                  │
+    │                                                                                          │
+    │  [ ] Enable UART10 on 40 Pin GPIO Header Axon-mini                                       │
+    │  [ ] Enable UART11 on 40 Pin GPIO Header Axon-mini                                       │
+    │  [ ] Enable UART12 on 40 Pin GPIO Header Axon-mini                                       │
+    │  [ ] Enable UART14 on 40 Pin GPIO Header Axon-mini                                       │
+    │  [ ] Enable UART15 on 40 Pin GPIO Header Axon-mini                                       │
+    │  [ ] Enable UART6 on 30 Pin GPIO FPC Connector Axon-mini                                 │
+    │  [ ] Enable UART8 on 30 Pin GPIO FPC Connector Axon-mini                                 │
+    │  [*] Enable UART9 on 40 Pin GPIO Header Axon-mini                                        │
+    │                                                                                          │
+    │                     <Ok>                         <Cancel>                                │
+    │                                                                                          │
+    └──────────────────────────────────────────────────────────────────────────────────────────┘
 
 6. To return back to terminal, press the ``Esc`` key until you exit from it.
 
@@ -98,18 +116,16 @@ How to check tty serial device ?
 
 .. code::
 
-    ls -l /dev/ttyS*
+    ls -l /dev/ttyHS*
 
-If you have turned on ``UART1`` then device ``/dev/ttyS1`` will be generated.
-
-.. note::
-    /dev/ttyS9 device is specific for bluetooth, you can find another devices.
+If you have turned on ``UART9`` then a serial device for that UART is generated.
+Use the device node shown by ``ls -l /dev/ttyHS*`` for that overlay.
 
 
 Example
 -----------
 
-**UART 1 Configuration**
+**UART 9 Configuration**
 
 .. list-table::
    :widths: 20 40 130
@@ -120,14 +136,14 @@ Example
      - **Header GPIO Pin**
      - **Schematic Name**
    * - GND
-     - Pin 8
+     - Pin 9
      - GND
    * - TX
-     - Pin 10 (GPIO2_B6)
-     - UART1_RX_M0
+     - Pin 15 (GPIO39)
+     - UART9_RX
    * - RX
-     - Pin 12 (GPIO2_B7)
-     - UART1_TX_M0
+     - Pin 13 (GPIO38)
+     - UART9_TX
 
 Running the Serial Console Program
 ----------------------------------
@@ -176,7 +192,7 @@ Running the Serial Console Program
 
         .. code-block::
             
-            sudo minicom -b <BaudRate> -D /dev/ttyS<UART_DEVICE_NUMBER>
+            sudo minicom -b <BaudRate> -D /dev/ttyHS<UART_DEVICE_NUMBER>
         
         .. note::
             

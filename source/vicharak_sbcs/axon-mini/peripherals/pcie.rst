@@ -25,7 +25,8 @@ peripherals like NVMe SSDs, network cards, and expansion HATs.
 
 On QCS6490:
 
-- Both controllers support **PCIe Gen 3 ×1** (one for NVMe storage, one for modular HAT expansion)
+- **PCIe 0** supports **PCIe Gen 3 ×2** for NVMe storage
+- **PCIe 1** supports **PCIe Gen 3 ×1** for modular HAT expansion
 
 PCIe Gen 3 utilizes the following signal lines for data transmission and control:
 
@@ -58,7 +59,7 @@ the supported interfaces on Axon Mini:
      - **Constraints**
    * - PCIe 0
      -
-       PCIe 3.0 (×1): ``pcie0``
+       PCIe 3.0 (×2): ``pcie0``
 
        SATA (via B-key / adapter where supported)
      - Modular NVMe/SATA Connector
@@ -204,7 +205,7 @@ You can also check negotiated link speed and width:
 
 For a healthy Gen 3 link, ``LnkSta`` should report Speed **8GT/s** (or the
 highest speed supported by both ends) and the expected lane width
-(``Width x1`` for PCIe 0 NVMe and PCIe 1 HAT, depending on the attached device).
+(``Width x2`` for PCIe 0 NVMe and ``Width x1`` for PCIe 1 HAT, depending on the attached device).
 
 Testing NVMe Storage (PCIe 0)
 -----------------------------
