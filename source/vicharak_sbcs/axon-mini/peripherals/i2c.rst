@@ -100,7 +100,23 @@ How to use GPIO Pins as I2C Protocol ?
     └──────────────────────────────────────────────────────────────────────────────────────────┘
 
 
-5. Select overlays as per your requirement ``( I2C1 / I2C2 / I2C5 / I2C7 )`` by pressing ``spacebar`` on keyboard, then select ``Ok``.
+5. Select overlays as per your requirement ``( I2C0 / I2C8 / I2C9 / I2C10 / I2C12 / I2C14 )`` by pressing ``spacebar`` on keyboard, then select ``Ok``.
+
+.. code-block:: console
+
+    ┌──────────────────────────────────┤ VICHARAK_CONFIG ├─────────────────────────────────────┐
+    │ Please select overlays:                                                                  │
+    │                                                                                          │
+    │  [*] Enable I2C0 on 40 Pin GPIO Header Axon-mini                                         │
+    │  [ ] Enable I2C10 on 40 Pin GPIO Header Axon-mini                                        │
+    │  [ ] Enable I2C12 on 40 Pin GPIO Header Axon-mini                                        │
+    │  [ ] Enable I2C14 on 40 Pin GPIO Header Axon-mini                                        │
+    │  [ ] Enable I2C8 on 40 Pin GPIO Header Axon-mini                                         │
+    │  [ ] Enable I2C9 on 40 Pin GPIO Header Axon-mini                                         │
+    │                                                                                          │
+    │                     <Ok>                         <Cancel>                                │
+    │                                                                                          │
+    └──────────────────────────────────────────────────────────────────────────────────────────┘
 
 6. To return back to terminal, press the ``Esc`` key until you exit from it.
 
@@ -117,7 +133,8 @@ Now, you can see ``I2C`` devices, which are accessible through device nodes such
    ls -l /dev/i2c-*
 
 
-If you have turned on ``I2C1`` then you can get device like this ``/dev/i2c-1``.
+If you have turned on ``I2C0`` then you can get a device like ``/dev/i2c-*``.
+Use ``sudo i2cdetect -l`` to match the enabled overlay to the bus number.
 
 These ``i2c-*`` device nodes allow users to communicate with I2C peripherals such as sensors, EEPROMs, and other slave devices connected to the I2C bus.
 
