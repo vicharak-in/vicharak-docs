@@ -101,6 +101,111 @@ If unsure about the HDMI output name, run:
 
 Use the output name marked as ``connected``.
 
+HDMI-CEC (Consumer Electronics Control)
+---------------------------------------
+
+HDMI-CEC allows the Axon board to communicate with and control a connected TV or monitor over the HDMI cable (for example, putting the TV into standby or waking it up).
+
+.. note::
+
+   Before testing, make sure **HDMI-CEC** is enabled in your TV or monitor settings. Different manufacturers often use different names for this setting (such as **SIMPLINK** on LG, **Anynet+** on Samsung, **BRAVIA Sync** on Sony, **EasyLink** on Philips, or **CEC** / **HDMI Control** on other models).
+
+Configure the CEC Device
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+Register the board's CEC adapter (``/dev/cec0``) as a playback device:
+
+.. code-block:: bash
+
+   sudo cec-ctl -d /dev/cec0 --playback
+
+Expected output:
+
+.. code-block:: text
+
+   Driver Info:
+           Driver Name                : dwhdmi-rockchip
+           Adapter Name               : dw_hdmi_qp
+           Capabilities               : 0x0000000e
+                   Logical Addresses
+                   Transmit
+                   Passthrough
+           Driver version             : 6.1.75
+           Available Logical Addresses: 4
+           Connector Info             : None
+           Physical Address           : 1.0.0.0
+           Logical Address Mask       : 0x0010
+           CEC Version                : 2.0
+           Vendor ID                  : 0x000c03 (HDMI)
+           OSD Name                   : 'Playback'
+           Logical Addresses          : 1 (Allow RC Passthrough)
+
+             Logical Address          : 4 (Playback Device 1)
+               Primary Device Type    : Playback
+               Logical Address Type   : Playback
+               All Device Types       : Playback
+               RC TV Profile          : None
+               Device Features        :
+                   None
+
+Check the CEC Topology
+^^^^^^^^^^^^^^^^^^^^^^
+
+Scan the HDMI-CEC bus to verify that the connected TV/monitor is detected:
+
+.. code-block:: bash
+
+   cec-ctl -d /dev/cec0 -S
+
+If the connection is correct and CEC is enabled on the display, the TV should appear in the ``Topology`` section (at address ``0.0.0.0``):
+
+.. code-block:: text
+
+   System Information for device 0 (TV) from device 4 (Playback Device 1):
+           CEC Version                : 1.4
+           Physical Address           : 0.0.0.0
+           Primary Device Type        : TV
+           Vendor ID                  : 0x00e091 (LG)
+           OSD Name                   : '8WS86'
+           Menu Language              : eng
+           Power Status               : On
+
+   Topology:
+
+       0.0.0.0: TV
+           1.0.0.0: Playback Device 1
+
+Send Standby and Wake Commands
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+Put the connected TV (logical address ``0``) into standby mode:
+
+.. code-block:: bash
+
+   cec-ctl -d /dev/cec0 --to 0 --standby
+
+Expected transmission log:
+
+.. code-block:: text
+
+   Transmit from Playback Device 1 to TV (4 to 0):
+   STANDBY (0x36)
+           Sequence: 33 Tx Timestamp: 564.698s
+
+Wake the TV up and switch it to the Axon input:
+
+.. code-block:: bash
+
+   cec-ctl -d /dev/cec0 --to 0 --image-view-on
+
+Expected transmission log:
+
+.. code-block:: text
+
+   Transmit from Playback Device 1 to TV (4 to 0):
+   IMAGE_VIEW_ON (0x04)
+           Sequence: 34 Tx Timestamp: 575.821s
+
 
 Troubleshooting: HDMI Not Detected or No Display
 ------------------------------------------------
